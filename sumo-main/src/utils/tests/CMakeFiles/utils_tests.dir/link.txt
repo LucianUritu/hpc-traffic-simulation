@@ -1,0 +1,2 @@
+/usr/bin/ar qc libutils_tests.a CMakeFiles/utils_tests.dir/InternalTest.cpp.o CMakeFiles/utils_tests.dir/InternalTestStep.cpp.o
+/usr/bin/ranlib libutils_tests.a

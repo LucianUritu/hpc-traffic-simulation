@@ -1,0 +1,15 @@
+<edges>
+    <!-- Sector A -->
+    <edge id="A1A2" from="A1" to="A2" numLanes="1" speed="10"/>
+    <edge id="A2A3" from="A2" to="A3" numLanes="1" speed="10"/>
+    <edge id="A3A1" from="A3" to="A1" numLanes="1" speed="10"/>
+
+    <!-- Sector B -->
+    <edge id="B1B2" from="B1" to="B2" numLanes="1" speed="10"/>
+    <edge id="B2B3" from="B2" to="B3" numLanes="1" speed="10"/>
+    <edge id="B3B1" from="B3" to="B1" numLanes="1" speed="10"/>
+
+    <!-- Shared road -->
+    <edge id="A3B3" from="A3" to="B3" numLanes="1" speed="10"/>
+    <edge id="B3A3" from="B3" to="A3" numLanes="1" speed="10"/>
+</edges>

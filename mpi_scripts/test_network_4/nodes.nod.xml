@@ -1,0 +1,21 @@
+<nodes>
+    <node id="A1" x="0" y="0" type="priority"/>
+    <node id="A2" x="0" y="100" type="priority"/>
+    <node id="A3" x="100" y="100" type="priority"/>
+    <node id="A4" x="100" y="0" type="priority"/>
+
+    <node id="B1" x="200" y="0" type="priority"/>
+    <node id="B2" x="200" y="100" type="priority"/>
+    <node id="B3" x="300" y="100" type="priority"/>
+    <node id="B4" x="300" y="0" type="priority"/>
+
+    <node id="C1" x="200" y="200" type="priority"/>
+    <node id="C2" x="200" y="300" type="priority"/>
+    <node id="C3" x="300" y="300" type="priority"/>
+    <node id="C4" x="300" y="200" type="priority"/>
+
+    <node id="D1" x="0" y="200" type="priority"/>
+    <node id="D2" x="0" y="300" type="priority"/>
+    <node id="D3" x="100" y="300" type="priority"/>
+    <node id="D4" x="100" y="200" type="priority"/>
+</nodes>

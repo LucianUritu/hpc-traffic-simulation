@@ -1,0 +1,1279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-04-29 13:35:38.921697 by Eclipse SUMO gtfs2pt.py v0.0.0
+<configuration>
+    <gtfs value="filtered_gtfs.zip"/>
+    <date value="20260429"/>
+    <network value="maastricht_pt_net.xml"/>
+    <stops value="pt_stops.add.xml"/>
+    <repair value="True"/>
+</configuration>
+-->
+
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <busStop id="340106453.0" lane="1352085651_0" startPos="0.00" endPos="6.88" friendlyPos="true" name="Lanaken, Cultureel Centrum">
+        <access friendlyPos="true" lane="-208584380_0" pos="0.00" length="2.79"/>
+        <access friendlyPos="true" lane="-208829844_0" pos="0.20" length="24.70"/>
+        <access friendlyPos="true" lane="-208829847_0" pos="2.34" length="8.77"/>
+        <access friendlyPos="true" lane="-208829852_0" pos="16.19" length="14.84"/>
+        <access friendlyPos="true" lane="-48839500_0" pos="94.81" length="25.23"/>
+        <access friendlyPos="true" lane="208584380_0" pos="5.18" length="6.63"/>
+        <access friendlyPos="true" lane="208829844_0" pos="0.00" length="25.94"/>
+        <access friendlyPos="true" lane="208829846_0" pos="0.00" length="11.69"/>
+        <access friendlyPos="true" lane="208829852_0" pos="8.82" length="19.65"/>
+        <access friendlyPos="true" lane="48839500_0" pos="0.00" length="29.16"/>
+    </busStop>
+    <busStop id="340106453.1" lane="18526043#0_0" startPos="13.54" endPos="28.54" friendlyPos="true" name="Lanaken, Gemeentehuis"/>
+    <busStop id="340106453.2" lane="316752573#1_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Lanaken, Atheneum Lincparc"/>
+    <busStop id="340106453.3" lane="335698651_0" startPos="24.08" endPos="39.08" friendlyPos="true" name="Lanaken, Wijngaardstraat"/>
+    <busStop id="340085865.0" lane="36238134_0" startPos="272.57" endPos="287.57" friendlyPos="true" name="Kanne, Rijkswacht"/>
+    <busStop id="340085865.1" lane="-355184581_0" startPos="1.79" endPos="16.79" friendlyPos="true" name="Kanne, Statieplein"/>
+    <busStop id="340085865.2" lane="38496530#0_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Kanne, Muizenberg"/>
+    <busStop id="340085865.3" lane="-628772593_0" startPos="106.80" endPos="121.80" friendlyPos="true" name="Vroenhoven, Weg naar Kanne"/>
+    <busStop id="340098564.0" lane="272834095#1_0" startPos="83.99" endPos="98.99" friendlyPos="true" name="Maastricht, Station perron D"/>
+    <busStop id="340098564.1" lane="-187074691#0_0" startPos="10.19" endPos="25.19" friendlyPos="true" name="Maastricht, Mosae Forum/Centrum"/>
+    <busStop id="340098564.2" lane="-48549755#1_0" startPos="50.08" endPos="65.08" friendlyPos="true" name="Maastricht, Boschstraat/Maagdendries"/>
+    <busStop id="340098564.3" lane="609694571#3_0" startPos="23.56" endPos="38.56" friendlyPos="true" name="Maastricht, Statensingel">
+        <access friendlyPos="true" lane="-1248263767#0_0" pos="21.63" length="65.31"/>
+        <access friendlyPos="true" lane="-40553398_0" pos="0.00" length="60.00"/>
+        <access friendlyPos="true" lane="-41988758#3_0" pos="4.62" length="57.31"/>
+        <access friendlyPos="true" lane="-41988758#4_0" pos="1.25" length="59.58"/>
+        <access friendlyPos="true" lane="-772137849_0" pos="0.00" length="68.57"/>
+        <access friendlyPos="true" lane="1248263767#0_0" pos="0.00" length="62.09"/>
+        <access friendlyPos="true" lane="1488804303_0" pos="3.34" length="5.85"/>
+        <access friendlyPos="true" lane="40553398_0" pos="52.72" length="63.29"/>
+        <access friendlyPos="true" lane="41988758#3_0" pos="34.23" length="62.09"/>
+        <access friendlyPos="true" lane="41988758#4_0" pos="0.00" length="64.22"/>
+    </busStop>
+    <busStop id="340098564.4" lane="719368669#0_0" startPos="17.17" endPos="32.17" friendlyPos="true" name="Maastricht, Koningin Emmaplein">
+        <access friendlyPos="true" lane="209908327#0_0" pos="3.18" length="5.42"/>
+        <access friendlyPos="true" lane="209908327#1_0" pos="0.20" length="2.53"/>
+        <access friendlyPos="true" lane="719368640#1_0" pos="0.00" length="22.81"/>
+        <access friendlyPos="true" lane="719368642#1_0" pos="0.00" length="13.98"/>
+        <access friendlyPos="true" lane="719368644_0" pos="0.00" length="5.24"/>
+        <access friendlyPos="true" lane="719368675#0_0" pos="1.63" length="29.83"/>
+        <access friendlyPos="true" lane="719368675#1_0" pos="7.89" length="6.17"/>
+        <access friendlyPos="true" lane="719368676#1_0" pos="0.00" length="2.50"/>
+        <access friendlyPos="true" lane="719368677#1_0" pos="0.00" length="5.70"/>
+        <access friendlyPos="true" lane="719368679#1_0" pos="0.00" length="13.86"/>
+    </busStop>
+    <busStop id="340098564.5" lane="47448001#0_0" startPos="1.66" endPos="16.66" friendlyPos="true" name="Maastricht, Sint-Annalaan">
+        <access friendlyPos="true" lane="1102899126#0_0" pos="1.46" length="51.67"/>
+        <access friendlyPos="true" lane="1102899126#1_0" pos="28.54" length="5.83"/>
+        <access friendlyPos="true" lane="143878776#0_0" pos="0.00" length="30.56"/>
+        <access friendlyPos="true" lane="38786027_1" pos="104.47" length="39.86"/>
+        <access friendlyPos="true" lane="696928216#2_0" pos="0.39" length="61.49"/>
+        <access friendlyPos="true" lane="696928216#3_0" pos="13.05" length="48.81"/>
+        <access friendlyPos="true" lane="696928216#4_0" pos="0.00" length="47.84"/>
+        <access friendlyPos="true" lane="7127240#2_0" pos="6.09" length="54.03"/>
+        <access friendlyPos="true" lane="7127240#3_0" pos="28.94" length="17.89"/>
+        <access friendlyPos="true" lane="7128608_0" pos="4.29" length="63.34"/>
+    </busStop>
+    <busStop id="340098564.6" lane="7128504#1_0" startPos="14.19" endPos="29.19" friendlyPos="true" name="Maastricht, Dr.Bakstraat">
+        <access friendlyPos="true" lane="-1110018425_0" pos="0.55" length="36.53"/>
+        <access friendlyPos="true" lane="-1230059395#0_0" pos="11.97" length="38.81"/>
+        <access friendlyPos="true" lane="1110018424_0" pos="0.00" length="37.83"/>
+        <access friendlyPos="true" lane="1110018425_0" pos="0.00" length="41.32"/>
+        <access friendlyPos="true" lane="1470072294#0_0" pos="0.00" length="27.44"/>
+        <access friendlyPos="true" lane="1470072294#1_0" pos="0.00" length="29.55"/>
+        <access friendlyPos="true" lane="1470072294#2_0" pos="0.00" length="34.05"/>
+        <access friendlyPos="true" lane="44736074_0" pos="40.02" length="28.73"/>
+        <access friendlyPos="true" lane="912825672_0" pos="2.80" length="25.51"/>
+        <access friendlyPos="true" lane="917383231_0" pos="0.00" length="25.58"/>
+    </busStop>
+    <busStop id="340098564.7" lane="-7128534#0_0" startPos="19.13" endPos="34.13" friendlyPos="true" name="Maastricht, Keurmeestersdreef Oost"/>
+    <busStop id="340098564.8" lane="-521742955#0_0" startPos="21.46" endPos="36.46" friendlyPos="true" name="Maastricht, Gewantmakersdreef Zuid"/>
+    <busStop id="340098564.9" lane="-7130037_0" startPos="14.31" endPos="29.31" friendlyPos="true" name="Maastricht, Javastraat"/>
+    <busStop id="340098564.10" lane="-1149767612#0_0" startPos="7.35" endPos="22.35" friendlyPos="true" name="Maastricht, Tongerseweg Kerkhof">
+        <access friendlyPos="true" lane="1149767581_0" pos="0.00" length="0.73"/>
+        <access friendlyPos="true" lane="1149767582#1_0" pos="0.00" length="3.65"/>
+        <access friendlyPos="true" lane="1149767609#4_0" pos="15.24" length="4.23"/>
+        <access friendlyPos="true" lane="1149767609#5_0" pos="0.00" length="5.30"/>
+        <access friendlyPos="true" lane="1149767620_0" pos="0.00" length="27.56"/>
+        <access friendlyPos="true" lane="469985413_0" pos="29.16" length="14.84"/>
+        <access friendlyPos="true" lane="469985414#1_0" pos="0.93" length="10.54"/>
+        <access friendlyPos="true" lane="469985414#2_0" pos="0.00" length="26.52"/>
+        <access friendlyPos="true" lane="469985414#3_0" pos="4.51" length="17.72"/>
+        <access friendlyPos="true" lane="471535970#0_0" pos="0.00" length="26.31"/>
+    </busStop>
+    <busStop id="340098564.11" lane="-1149767512_0" startPos="1.95" endPos="16.95" friendlyPos="true" name="Maastricht, Tongerseweg Wolder">
+        <access friendlyPos="true" lane="-1149767530_0" pos="0.00" length="94.92"/>
+        <access friendlyPos="true" lane="-7129478#1_0" pos="0.00" length="56.67"/>
+        <access friendlyPos="true" lane="-7129533_0" pos="36.21" length="52.79"/>
+        <access friendlyPos="true" lane="1149767481_0" pos="0.20" length="20.95"/>
+        <access friendlyPos="true" lane="1149767522#1_0" pos="0.20" length="99.70"/>
+        <access friendlyPos="true" lane="1149767532#1_0" pos="14.11" length="104.28"/>
+        <access friendlyPos="true" lane="1151965047#4_0" pos="0.20" length="94.28"/>
+        <access friendlyPos="true" lane="7129478#1_0" pos="27.15" length="60.60"/>
+        <access friendlyPos="true" lane="7129478#2_0" pos="0.00" length="57.66"/>
+        <access friendlyPos="true" lane="769662843_0" pos="0.00" length="22.29"/>
+    </busStop>
+    <busStop id="340098564.12" lane="-528485716#0_0" startPos="170.78" endPos="185.78" friendlyPos="true" name="Vroenhoven, Grens"/>
+    <busStop id="340117482.0" lane="1340342444#0_0" startPos="26.62" endPos="41.62" friendlyPos="true" name="Veldwezelt, Grens"/>
+    <busStop id="340117482.1" lane="1364760147_0" startPos="33.89" endPos="48.89" friendlyPos="true" name="Maastricht, Dousberg"/>
+    <busStop id="340117482.2" lane="302057591#0_0" startPos="30.36" endPos="45.36" friendlyPos="true" name="Maastricht, Via Regia/Brusselsepoort"/>
+    <busStop id="340117482.3" lane="464918870#0_0" startPos="16.10" endPos="31.10" friendlyPos="true" name="Maastricht, Via Regia/Sint-Annadal">
+        <access friendlyPos="true" lane="-1016892908_0" pos="0.00" length="37.16"/>
+        <access friendlyPos="true" lane="-1200774317_0" pos="4.52" length="34.77"/>
+        <access friendlyPos="true" lane="1102899126#1_1" pos="10.33" length="32.77"/>
+        <access friendlyPos="true" lane="1200774317_0" pos="0.00" length="39.07"/>
+        <access friendlyPos="true" lane="1450018607_0" pos="0.20" length="14.42"/>
+        <access friendlyPos="true" lane="229915458_0" pos="18.32" length="29.22"/>
+        <access friendlyPos="true" lane="696928216#0_0" pos="0.20" length="18.70"/>
+        <access friendlyPos="true" lane="696928216#1_0" pos="0.20" length="16.78"/>
+        <access friendlyPos="true" lane="696928216#2_0" pos="0.00" length="15.91"/>
+        <access friendlyPos="true" lane="696928216#3_0" pos="0.00" length="18.88"/>
+    </busStop>
+    <busStop id="340117482.4" lane="719368609_0" startPos="27.18" endPos="42.18" friendlyPos="true" name="Maastricht, Koningin Emmaplein">
+        <access friendlyPos="true" lane="424084917_0" pos="14.43" length="16.72"/>
+        <access friendlyPos="true" lane="500126389#0_0" pos="0.00" length="20.38"/>
+        <access friendlyPos="true" lane="500126389#1_0" pos="0.00" length="26.86"/>
+        <access friendlyPos="true" lane="719368598_0" pos="0.00" length="21.50"/>
+        <access friendlyPos="true" lane="719368599#1_0" pos="0.00" length="23.88"/>
+        <access friendlyPos="true" lane="719368603#0_0" pos="0.00" length="15.01"/>
+        <access friendlyPos="true" lane="719368603#1_0" pos="0.00" length="21.02"/>
+        <access friendlyPos="true" lane="719368655#1_0" pos="6.62" length="28.07"/>
+        <access friendlyPos="true" lane="719368656#1_0" pos="6.99" length="20.97"/>
+        <access friendlyPos="true" lane="719975303_0" pos="0.20" length="22.25"/>
+    </busStop>
+    <busStop id="340117482.5" lane="609694568#1_0" startPos="16.44" endPos="31.44" friendlyPos="true" name="Maastricht, Statensingel">
+        <access friendlyPos="true" lane="1317833051_0" pos="0.00" length="66.87"/>
+        <access friendlyPos="true" lane="1488804307_0" pos="0.00" length="9.41"/>
+        <access friendlyPos="true" lane="776809750#7_0" pos="11.34" length="71.83"/>
+        <access friendlyPos="true" lane="776809750#8_0" pos="12.47" length="47.10"/>
+        <access friendlyPos="true" lane="776810883#0_0" pos="0.00" length="67.28"/>
+        <access friendlyPos="true" lane="860778694#0_0" pos="0.00" length="50.83"/>
+        <access friendlyPos="true" lane="860778694#1_0" pos="0.00" length="58.43"/>
+        <access friendlyPos="true" lane="883222387#0_0" pos="2.23" length="42.77"/>
+        <access friendlyPos="true" lane="883222387#1_0" pos="1.49" length="37.06"/>
+        <access friendlyPos="true" lane="883222387#2_0" pos="0.00" length="37.63"/>
+    </busStop>
+    <busStop id="340117482.6" lane="-251156563#3_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Boschstraat/Markt"/>
+    <busStop id="340117482.7" lane="-480932090_0" startPos="70.46" endPos="85.46" friendlyPos="true" name="Maastricht, Station perron D"/>
+    <busStop id="340104019.0" lane="208829848_0" startPos="0.00" endPos="0.20" friendlyPos="true" name="Lanaken, Cultureel Centrum"/>
+    <busStop id="340094095.3" lane="246417925#1_0" startPos="26.42" endPos="41.42" friendlyPos="true" name="Lanaken, Vertakking"/>
+    <busStop id="340094095.4" lane="246417925#6_0" startPos="61.36" endPos="76.36" friendlyPos="true" name="Lanaken, Pietersheim"/>
+    <busStop id="340094095.5" lane="657049147#5_0" startPos="25.48" endPos="40.48" friendlyPos="true" name="Lanaken, Tournebride"/>
+    <busStop id="340085869.0" lane="-246417925#6_0" startPos="32.78" endPos="47.78" friendlyPos="true" name="Lanaken, Pietersheim"/>
+    <busStop id="340085869.1" lane="-246417925#1_0" startPos="24.42" endPos="39.42" friendlyPos="true" name="Lanaken, Vertakking"/>
+    <busStop id="340085869.2" lane="-316752572#0_0" startPos="38.99" endPos="53.99" friendlyPos="true" name="Lanaken, Atheneum Lincparc"/>
+    <busStop id="340085869.3" lane="208699784_0" startPos="30.79" endPos="45.79" friendlyPos="true" name="Lanaken, Gemeentehuis">
+        <access friendlyPos="true" lane="-149115310_0" pos="0.00" length="54.65"/>
+        <access friendlyPos="true" lane="-350325952_0" pos="16.69" length="43.64"/>
+        <access friendlyPos="true" lane="-8519185_0" pos="11.21" length="41.60"/>
+        <access friendlyPos="true" lane="149115310_0" pos="49.45" length="58.28"/>
+        <access friendlyPos="true" lane="18526043#0_0" pos="7.59" length="29.09"/>
+        <access friendlyPos="true" lane="208699779_0" pos="0.00" length="27.18"/>
+        <access friendlyPos="true" lane="350325952_0" pos="0.00" length="47.96"/>
+        <access friendlyPos="true" lane="8519182#0_0" pos="43.27" length="49.88"/>
+        <access friendlyPos="true" lane="8519182#1_0" pos="22.21" length="16.74"/>
+        <access friendlyPos="true" lane="8519185_0" pos="0.00" length="38.10"/>
+    </busStop>
+    <busStop id="340084666.0" lane="5122477_0" startPos="5.86" endPos="20.86" friendlyPos="true" name="Kanne, Statieplein"/>
+    <busStop id="340084666.1" lane="35544759_0" startPos="3.20" endPos="18.20" friendlyPos="true" name="Kanne, Rijkswacht"/>
+    <busStop id="340086347.0" lane="4784888#5_0" startPos="76.84" endPos="91.84" friendlyPos="true" name="Smeermaas, Maaseikersteenweg"/>
+    <busStop id="340086347.1" lane="4784888#10_0" startPos="8.04" endPos="23.04" friendlyPos="true" name="Smeermaas, Veugenlaan"/>
+    <busStop id="340086347.2" lane="509492316#2_0" startPos="22.09" endPos="37.09" friendlyPos="true" name="Smeermaas, Jeugdpark"/>
+    <busStop id="340086347.3" lane="746958300#1_0" startPos="16.07" endPos="31.07" friendlyPos="true" name="Smeermaas, Kruispunt"/>
+    <busStop id="340086347.4" lane="678576047#1_0" startPos="27.55" endPos="42.55" friendlyPos="true" name="Smeermaas, Nijverheidslaan"/>
+    <busStop id="340086347.9" lane="136323074#1_0" startPos="162.63" endPos="177.63" friendlyPos="true" name="Lanaken, Kapel"/>
+    <busStop id="340083093.3" lane="609694569#2_0" startPos="22.45" endPos="37.45" friendlyPos="true" name="Maastricht, Statensingel">
+        <access friendlyPos="true" lane="-134440563_0" pos="0.20" length="38.44"/>
+        <access friendlyPos="true" lane="-689485339#0_0" pos="22.07" length="41.03"/>
+        <access friendlyPos="true" lane="-689485339#1_0" pos="9.61" length="51.40"/>
+        <access friendlyPos="true" lane="134440563_0" pos="0.00" length="33.84"/>
+        <access friendlyPos="true" lane="1383950486#1_0" pos="60.75" length="54.58"/>
+        <access friendlyPos="true" lane="1488804305_0" pos="1.77" length="16.84"/>
+        <access friendlyPos="true" lane="684004450_0" pos="6.43" length="51.67"/>
+        <access friendlyPos="true" lane="689485339#0_0" pos="0.00" length="36.48"/>
+        <access friendlyPos="true" lane="689485339#1_0" pos="0.00" length="47.40"/>
+        <access friendlyPos="true" lane="776809750#7_0" pos="0.00" length="49.71"/>
+    </busStop>
+    <busStop id="340083093.4" lane="79810796#0_0" startPos="41.65" endPos="56.65" friendlyPos="true" name="Maastricht, Cabergerweg"/>
+    <busStop id="340083093.5" lane="1271550588_0" startPos="28.51" endPos="43.51" friendlyPos="true" name="Maastricht, Brusselseweg Sandersweg">
+        <access friendlyPos="true" lane="-7127648#0_0" pos="0.20" length="69.26"/>
+        <access friendlyPos="true" lane="-7127648#1_0" pos="46.53" length="70.39"/>
+        <access friendlyPos="true" lane="-756598234#2_0" pos="0.00" length="81.85"/>
+        <access friendlyPos="true" lane="-756598234#3_0" pos="0.20" length="81.77"/>
+        <access friendlyPos="true" lane="1273153464#1_0" pos="0.20" length="103.87"/>
+        <access friendlyPos="true" lane="1273153464#2_0" pos="0.00" length="103.67"/>
+        <access friendlyPos="true" lane="7127648#0_0" pos="0.00" length="74.32"/>
+        <access friendlyPos="true" lane="7127648#1_0" pos="0.00" length="75.04"/>
+        <access friendlyPos="true" lane="756598234#2_0" pos="116.71" length="77.06"/>
+        <access friendlyPos="true" lane="756598234#3_0" pos="0.00" length="76.97"/>
+    </busStop>
+    <busStop id="340083093.8" lane="246417955_0" startPos="0.00" endPos="6.90" friendlyPos="true" name="Lanaken, Cultureel Centrum">
+        <access friendlyPos="true" lane="-208829844_0" pos="0.20" length="9.64"/>
+        <access friendlyPos="true" lane="-208829845#0_0" pos="0.20" length="16.17"/>
+        <access friendlyPos="true" lane="-208829847_0" pos="0.00" length="12.00"/>
+        <access friendlyPos="true" lane="-208829849_0" pos="0.00" length="15.64"/>
+        <access friendlyPos="true" lane="-208829852_0" pos="25.02" length="12.23"/>
+        <access friendlyPos="true" lane="208829844_0" pos="0.00" length="14.06"/>
+        <access friendlyPos="true" lane="208829845#0_0" pos="0.00" length="20.03"/>
+        <access friendlyPos="true" lane="208829846_0" pos="2.14" length="15.96"/>
+        <access friendlyPos="true" lane="208829848_0" pos="0.20" length="19.06"/>
+        <access friendlyPos="true" lane="208829852_0" pos="0.00" length="16.48"/>
+    </busStop>
+    <busStop id="340118797.5" lane="246417933#2_0" startPos="24.00" endPos="39.00" friendlyPos="true" name="Lanaken, Politie"/>
+    <busStop id="340111530.0" lane="-335698651_0" startPos="7.60" endPos="22.60" friendlyPos="true" name="Lanaken, Wijngaardstraat"/>
+    <busStop id="340111530.6" lane="521193710#2_0" startPos="22.14" endPos="37.14" friendlyPos="true" name="Lanaken, Politie"/>
+    <busStop id="340111530.7" lane="-678576047#1_0" startPos="20.69" endPos="35.69" friendlyPos="true" name="Smeermaas, Nijverheidslaan"/>
+    <busStop id="340111530.8" lane="-746958300#0_0" startPos="9.87" endPos="24.87" friendlyPos="true" name="Smeermaas, Kruispunt"/>
+    <busStop id="340111530.9" lane="-509492316#0_0" startPos="14.00" endPos="29.00" friendlyPos="true" name="Smeermaas, Jeugdpark"/>
+    <busStop id="340111530.10" lane="-4784888#9_0" startPos="29.09" endPos="44.09" friendlyPos="true" name="Smeermaas, Veugenlaan"/>
+    <busStop id="340111530.11" lane="-4784888#5_0" startPos="33.91" endPos="48.91" friendlyPos="true" name="Smeermaas, Maaseikersteenweg"/>
+    <busStop id="340087729.0" lane="-136323074#1_0" startPos="62.32" endPos="77.32" friendlyPos="true" name="Lanaken, Kapel"/>
+    <busStop id="340087729.7" lane="-1271550588_0" startPos="46.73" endPos="61.73" friendlyPos="true" name="Maastricht, Brusselseweg Sandersweg">
+        <access friendlyPos="true" lane="-7127648#2_0" pos="199.83" length="107.76"/>
+        <access friendlyPos="true" lane="-756598234#2_0" pos="0.00" length="35.22"/>
+        <access friendlyPos="true" lane="-756598234#3_0" pos="0.00" length="32.09"/>
+        <access friendlyPos="true" lane="1273153464#0_0" pos="0.00" length="47.97"/>
+        <access friendlyPos="true" lane="1273153464#1_0" pos="0.00" length="48.98"/>
+        <access friendlyPos="true" lane="1273153464#2_0" pos="0.00" length="50.86"/>
+        <access friendlyPos="true" lane="41219741#1_0" pos="49.15" length="121.07"/>
+        <access friendlyPos="true" lane="7127648#2_0" pos="62.25" length="112.56"/>
+        <access friendlyPos="true" lane="756598234#2_0" pos="116.71" length="31.72"/>
+        <access friendlyPos="true" lane="756598234#3_0" pos="0.20" length="28.32"/>
+    </busStop>
+    <busStop id="340084531.0" lane="528485716#0_0" startPos="75.64" endPos="90.64" friendlyPos="true" name="Vroenhoven, Grens"/>
+    <busStop id="340084531.1" lane="1101677491_0" startPos="7.77" endPos="22.77" friendlyPos="true" name="Maastricht, Tongerseweg Wolder">
+        <access friendlyPos="true" lane="-1149767522#0_0" pos="0.00" length="35.52"/>
+        <access friendlyPos="true" lane="-1149767523#0_0" pos="0.00" length="36.88"/>
+        <access friendlyPos="true" lane="-1149767530_0" pos="0.20" length="34.26"/>
+        <access friendlyPos="true" lane="-7129533_0" pos="17.79" length="26.70"/>
+        <access friendlyPos="true" lane="1149767522#1_0" pos="0.00" length="39.02"/>
+        <access friendlyPos="true" lane="1149767523#1_0" pos="0.20" length="39.39"/>
+        <access friendlyPos="true" lane="1149767532#1_0" pos="14.11" length="43.97"/>
+        <access friendlyPos="true" lane="1151965047#4_0" pos="0.20" length="32.45"/>
+        <access friendlyPos="true" lane="7129478#2_0" pos="15.97" length="31.50"/>
+        <access friendlyPos="true" lane="7130091#0_0" pos="0.00" length="47.17"/>
+    </busStop>
+    <busStop id="340084531.2" lane="1149767612#0_0" startPos="29.85" endPos="44.85" friendlyPos="true" name="Maastricht, Tongerseweg Kerkhof">
+        <access friendlyPos="true" lane="-1149767568_0" pos="1.62" length="60.77"/>
+        <access friendlyPos="true" lane="-26792984_0" pos="55.81" length="63.78"/>
+        <access friendlyPos="true" lane="1149767567#0_0" pos="0.20" length="64.02"/>
+        <access friendlyPos="true" lane="1149767567#1_0" pos="0.20" length="62.00"/>
+        <access friendlyPos="true" lane="1149767567#2_0" pos="0.20" length="60.97"/>
+        <access friendlyPos="true" lane="1149767568_0" pos="3.51" length="62.25"/>
+        <access friendlyPos="true" lane="1450001986_0" pos="0.16" length="9.77"/>
+        <access friendlyPos="true" lane="26792984_0" pos="82.67" length="58.99"/>
+        <access friendlyPos="true" lane="469985498#1_0" pos="147.54" length="61.39"/>
+        <access friendlyPos="true" lane="7129914_0" pos="52.09" length="77.48"/>
+    </busStop>
+    <busStop id="340084531.3" lane="7128117#0_0" startPos="95.32" endPos="110.32" friendlyPos="true" name="Maastricht, Javastraat"/>
+    <busStop id="340084531.4" lane="521742953_0" startPos="95.32" endPos="110.32" friendlyPos="true" name="Maastricht, Gewantmakersdreef Zuid"/>
+    <busStop id="340084531.5" lane="7128512#1_0" startPos="69.43" endPos="84.43" friendlyPos="true" name="Maastricht, Keurmeestersdreef Oost"/>
+    <busStop id="340084531.6" lane="1329488146_0" startPos="24.51" endPos="39.51" friendlyPos="true" name="Maastricht, Dr.Bakstraat"/>
+    <busStop id="340127571.1" lane="38495373#3_0" startPos="1.36" endPos="16.36" friendlyPos="true" name="Kanne, Statieplein"/>
+    <busStop id="340103480.6" lane="1417492338#3_0" startPos="16.27" endPos="31.27" friendlyPos="true" name="Maastricht, Via Regia/A.Flamentstraat"/>
+    <busStop id="340103480.7" lane="7129474#2_0" startPos="6.53" endPos="21.53" friendlyPos="true" name="Maastricht, Dousberg"/>
+    <busStop id="340098484.0" lane="628772593_0" startPos="50.55" endPos="65.55" friendlyPos="true" name="Vroenhoven, Weg naar Kanne"/>
+    <busStop id="340098484.1" lane="-38496530#1_0" startPos="1.91" endPos="16.91" friendlyPos="true" name="Kanne, Muizenberg"/>
+    <busStop id="347539133.0" lane="1460144408#1_0" startPos="18.32" endPos="33.32" friendlyPos="true" name="Maastricht, Planetenhof">
+        <access friendlyPos="true" lane="-144319723#0_0" pos="0.00" length="50.19"/>
+        <access friendlyPos="true" lane="-144319723#1_0" pos="29.11" length="48.45"/>
+        <access friendlyPos="true" lane="-144319728#0_0" pos="16.06" length="39.40"/>
+        <access friendlyPos="true" lane="-7129285#0_0" pos="58.66" length="52.02"/>
+        <access friendlyPos="true" lane="-7129667_0" pos="0.00" length="55.18"/>
+        <access friendlyPos="true" lane="144319723#0_0" pos="0.20" length="45.59"/>
+        <access friendlyPos="true" lane="144319723#1_0" pos="0.00" length="43.64"/>
+        <access friendlyPos="true" lane="144319728#0_0" pos="13.99" length="44.19"/>
+        <access friendlyPos="true" lane="7129667_0" pos="0.20" length="51.08"/>
+        <access friendlyPos="true" lane="954981247#0_0" pos="0.60" length="23.49"/>
+    </busStop>
+    <busStop id="347539133.1" lane="7129957#3_0" startPos="30.59" endPos="45.59" friendlyPos="true" name="Maastricht, Herculeshof"/>
+    <busStop id="347539133.2" lane="7128724#4_0" startPos="0.00" endPos="0.20" friendlyPos="true" name="Maastricht, Capitoolhof"/>
+    <busStop id="347539133.3" lane="7128724#13_0" startPos="11.33" endPos="26.33" friendlyPos="true" name="Maastricht, Appiushof"/>
+    <busStop id="347539133.4" lane="934951614#3_0" startPos="19.45" endPos="34.45" friendlyPos="true" name="Maastricht, Keurmeestersdreef west"/>
+    <busStop id="347539133.5" lane="7128563#4_0" startPos="59.97" endPos="74.97" friendlyPos="true" name="Maastricht, Winkelcentrum/Belfort"/>
+    <busStop id="347539133.14" lane="7126208#1_0" startPos="26.75" endPos="41.75" friendlyPos="true" name="Maastricht, Wilhelminasingel">
+        <access friendlyPos="true" lane="1230048228#0_0" pos="1.33" length="54.30"/>
+        <access friendlyPos="true" lane="1230048228#1_0" pos="30.10" length="6.78"/>
+        <access friendlyPos="true" lane="1445999502_0" pos="0.00" length="53.72"/>
+        <access friendlyPos="true" lane="1445999503_0" pos="7.13" length="52.01"/>
+        <access friendlyPos="true" lane="32082123#3_0" pos="53.09" length="29.46"/>
+        <access friendlyPos="true" lane="32082123#4_0" pos="0.00" length="47.51"/>
+        <access friendlyPos="true" lane="32082123#5_0" pos="0.00" length="54.93"/>
+        <access friendlyPos="true" lane="978832407#0_0" pos="1.27" length="48.97"/>
+        <access friendlyPos="true" lane="978832407#1_0" pos="2.89" length="46.90"/>
+        <access friendlyPos="true" lane="978832407#2_0" pos="0.00" length="48.27"/>
+    </busStop>
+    <busStop id="347539133.15" lane="38785607#1_0" startPos="33.83" endPos="48.83" friendlyPos="true" name="Maastricht, Centre Céramique"/>
+    <busStop id="347539133.16" lane="1148696770_0" startPos="30.23" endPos="45.23" friendlyPos="true" name="Maastricht, Bonnefantenmuseum">
+        <access friendlyPos="true" lane="-108132152_0" pos="13.28" length="80.55"/>
+        <access friendlyPos="true" lane="-7125929#2_0" pos="0.00" length="86.10"/>
+        <access friendlyPos="true" lane="-7125929#3_0" pos="0.34" length="85.92"/>
+        <access friendlyPos="true" lane="108132152_0" pos="41.04" length="73.74"/>
+        <access friendlyPos="true" lane="108132153#0_0" pos="0.00" length="58.20"/>
+        <access friendlyPos="true" lane="132085417#2_0" pos="36.14" length="64.26"/>
+        <access friendlyPos="true" lane="4839155#0_0" pos="27.83" length="57.16"/>
+        <access friendlyPos="true" lane="4839155#1_0" pos="18.28" length="45.38"/>
+        <access friendlyPos="true" lane="7125929#2_0" pos="23.64" length="81.30"/>
+        <access friendlyPos="true" lane="7125929#3_0" pos="0.00" length="81.13"/>
+    </busStop>
+    <busStop id="347539133.17" lane="1148857357#1_0" startPos="18.75" endPos="33.75" friendlyPos="true" name="Maastricht, Gouvernement">
+        <access friendlyPos="true" lane="-1148857359#0_0" pos="0.00" length="66.53"/>
+        <access friendlyPos="true" lane="-194664123#1_0" pos="0.00" length="47.82"/>
+        <access friendlyPos="true" lane="-7123998#2_0" pos="0.00" length="57.57"/>
+        <access friendlyPos="true" lane="-7123998#3_0" pos="0.00" length="55.71"/>
+        <access friendlyPos="true" lane="1167088879#0_0" pos="3.37" length="60.61"/>
+        <access friendlyPos="true" lane="1167088889_0" pos="69.67" length="62.40"/>
+        <access friendlyPos="true" lane="194664123#1_0" pos="32.95" length="45.28"/>
+        <access friendlyPos="true" lane="226217549_0" pos="0.74" length="17.75"/>
+        <access friendlyPos="true" lane="7123998#2_0" pos="53.03" length="52.95"/>
+        <access friendlyPos="true" lane="7123998#3_0" pos="0.20" length="50.92"/>
+    </busStop>
+    <busStop id="347539133.18" lane="1155419128#0_0" startPos="11.61" endPos="26.61" friendlyPos="true" name="Maastricht, Randwycksingel">
+        <access friendlyPos="true" lane="-128448534_0" pos="54.43" length="81.86"/>
+        <access friendlyPos="true" lane="-207598687_0" pos="50.83" length="88.94"/>
+        <access friendlyPos="true" lane="-26950108_0" pos="0.00" length="56.13"/>
+        <access friendlyPos="true" lane="-47800678#3_0" pos="17.89" length="107.27"/>
+        <access friendlyPos="true" lane="-47800678#5_0" pos="0.00" length="97.67"/>
+        <access friendlyPos="true" lane="1148857338_0" pos="24.41" length="77.07"/>
+        <access friendlyPos="true" lane="1148857343_0" pos="3.86" length="45.14"/>
+        <access friendlyPos="true" lane="207598687_0" pos="12.53" length="83.80"/>
+        <access friendlyPos="true" lane="26950108_0" pos="57.71" length="60.41"/>
+        <access friendlyPos="true" lane="47800678#5_0" pos="8.23" length="101.59"/>
+    </busStop>
+    <busStop id="347539133.19" lane="7123250#0_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Forum MECC">
+        <access friendlyPos="true" lane="116514934#1_0" pos="13.19" length="19.86"/>
+        <access friendlyPos="true" lane="27288311_0" pos="51.98" length="34.11"/>
+        <access friendlyPos="true" lane="29564034#0_0" pos="0.00" length="24.49"/>
+        <access friendlyPos="true" lane="29564034#1_0" pos="0.00" length="33.80"/>
+        <access friendlyPos="true" lane="571296271#1_0" pos="61.82" length="35.45"/>
+        <access friendlyPos="true" lane="571296271#2_0" pos="0.00" length="33.01"/>
+        <access friendlyPos="true" lane="589148385#0_0" pos="0.20" length="23.81"/>
+        <access friendlyPos="true" lane="589148385#1_0" pos="0.00" length="23.76"/>
+        <access friendlyPos="true" lane="654505815#0_0" pos="33.48" length="31.32"/>
+        <access friendlyPos="true" lane="654505815#1_0" pos="5.40" length="25.67"/>
+    </busStop>
+    <busStop id="347539133.20" lane="570438203#1_0" startPos="9.78" endPos="24.78" friendlyPos="true" name="Maastricht, MUMC">
+        <access friendlyPos="true" lane="-27155418#0_0" pos="5.82" length="9.04"/>
+        <access friendlyPos="true" lane="-27155418#1_0" pos="42.43" length="18.66"/>
+        <access friendlyPos="true" lane="-570438204#0_0" pos="0.00" length="16.62"/>
+        <access friendlyPos="true" lane="132612793#0_0" pos="0.20" length="24.61"/>
+        <access friendlyPos="true" lane="132612793#1_0" pos="0.20" length="17.76"/>
+        <access friendlyPos="true" lane="132612793#2_0" pos="0.00" length="12.57"/>
+        <access friendlyPos="true" lane="132612793#3_0" pos="0.00" length="16.43"/>
+        <access friendlyPos="true" lane="27155418#0_0" pos="39.14" length="4.24"/>
+        <access friendlyPos="true" lane="27155418#1_0" pos="0.00" length="16.94"/>
+        <access friendlyPos="true" lane="570438204#0_0" pos="18.74" length="21.33"/>
+    </busStop>
+    <busStop id="347539133.21" lane="570433970#0_0" startPos="163.57" endPos="178.57" friendlyPos="true" name="Maastricht, Kapittellaan">
+        <access friendlyPos="true" lane="-1460614677_0" pos="0.00" length="30.17"/>
+        <access friendlyPos="true" lane="1460614677_0" pos="41.39" length="28.21"/>
+        <access friendlyPos="true" lane="1460614678#1_0" pos="26.67" length="23.38"/>
+        <access friendlyPos="true" lane="1460614679#0_0" pos="12.68" length="9.48"/>
+        <access friendlyPos="true" lane="1460614679#1_0" pos="0.00" length="25.11"/>
+        <access friendlyPos="true" lane="1460614680_0" pos="17.59" length="19.04"/>
+        <access friendlyPos="true" lane="31663107_0" pos="10.50" length="33.87"/>
+        <access friendlyPos="true" lane="476708533#0_0" pos="12.43" length="20.80"/>
+        <access friendlyPos="true" lane="476708533#1_0" pos="0.00" length="24.71"/>
+        <access friendlyPos="true" lane="476708533#2_0" pos="0.00" length="41.43"/>
+    </busStop>
+    <busStop id="347539133.22" lane="-144319719#0_0" startPos="36.40" endPos="51.40" friendlyPos="true" name="Maastricht, De Beente"/>
+    <busStop id="347539133.23" lane="7123764#2_0" startPos="0.00" endPos="9.48" friendlyPos="true" name="Maastricht, Heugemerstraat/Wardehof"/>
+    <busStop id="347539133.24" lane="144319724#1_0" startPos="52.19" endPos="67.19" friendlyPos="true" name="Maastricht, Oude Maasstraat"/>
+    <busStop id="347539133.25" lane="-149775583#2_0" startPos="19.30" endPos="34.30" friendlyPos="true" name="Maastricht, Balsemienbeemd"/>
+    <busStop id="347539134.0" lane="149775583#2_0" startPos="19.30" endPos="34.30" friendlyPos="true" name="Maastricht, Beemdenplein/Maasveld"/>
+    <busStop id="347539134.2" lane="7123885#1_0" startPos="73.97" endPos="88.97" friendlyPos="true" name="Maastricht, Termileslaan"/>
+    <busStop id="347539134.3" lane="7123836#3_0" startPos="6.07" endPos="21.07" friendlyPos="true" name="Maastricht, Wardehofplein"/>
+    <busStop id="347539134.4" lane="-570433970#0_0" startPos="26.42" endPos="41.42" friendlyPos="true" name="Maastricht, Kapittellaan">
+        <access friendlyPos="true" lane="-1460614677_0" pos="0.00" length="14.08"/>
+        <access friendlyPos="true" lane="1460614677_0" pos="41.39" length="15.39"/>
+        <access friendlyPos="true" lane="1460614678#0_0" pos="30.19" length="43.54"/>
+        <access friendlyPos="true" lane="1460614678#1_0" pos="1.06" length="43.33"/>
+        <access friendlyPos="true" lane="1460614679#0_0" pos="20.97" length="11.69"/>
+        <access friendlyPos="true" lane="1460614679#1_0" pos="0.00" length="12.66"/>
+        <access friendlyPos="true" lane="1460614680_0" pos="18.66" length="15.14"/>
+        <access friendlyPos="true" lane="476708533#0_0" pos="16.74" length="40.16"/>
+        <access friendlyPos="true" lane="476708533#1_0" pos="0.20" length="38.17"/>
+        <access friendlyPos="true" lane="476708533#2_0" pos="0.00" length="49.10"/>
+    </busStop>
+    <busStop id="347539134.5" lane="570438204#0_0" startPos="3.74" endPos="18.74" friendlyPos="true" name="Maastricht, MUMC"/>
+    <busStop id="347539134.6" lane="7123261#1_0" startPos="18.79" endPos="33.79" friendlyPos="true" name="Maastricht, Forum MECC">
+        <access friendlyPos="true" lane="-908916428#0_0" pos="0.00" length="56.29"/>
+        <access friendlyPos="true" lane="-908916428#1_0" pos="5.90" length="51.90"/>
+        <access friendlyPos="true" lane="116514934#1_0" pos="32.39" length="8.77"/>
+        <access friendlyPos="true" lane="29564034#0_0" pos="6.91" length="36.80"/>
+        <access friendlyPos="true" lane="29564034#1_0" pos="3.03" length="34.74"/>
+        <access friendlyPos="true" lane="557152974_0" pos="0.00" length="39.17"/>
+        <access friendlyPos="true" lane="557152975_0" pos="0.00" length="39.01"/>
+        <access friendlyPos="true" lane="908916426_0" pos="0.20" length="49.05"/>
+        <access friendlyPos="true" lane="908916428#0_0" pos="55.10" length="56.47"/>
+        <access friendlyPos="true" lane="908916428#1_0" pos="0.00" length="47.13"/>
+    </busStop>
+    <busStop id="347539134.7" lane="1148857329_0" startPos="0.00" endPos="13.93" friendlyPos="true" name="Maastricht, Randwycksingel">
+        <access friendlyPos="true" lane="-128448534_0" pos="46.34" length="46.89"/>
+        <access friendlyPos="true" lane="-207598687_0" pos="50.83" length="120.86"/>
+        <access friendlyPos="true" lane="-26950108_0" pos="0.00" length="91.49"/>
+        <access friendlyPos="true" lane="-47800678#5_0" pos="0.00" length="115.00"/>
+        <access friendlyPos="true" lane="1148857338_0" pos="32.32" length="42.08"/>
+        <access friendlyPos="true" lane="1148857343_0" pos="3.86" length="80.62"/>
+        <access friendlyPos="true" lane="1247827593_0" pos="33.27" length="134.36"/>
+        <access friendlyPos="true" lane="207598687_0" pos="12.53" length="115.05"/>
+        <access friendlyPos="true" lane="26950108_0" pos="57.71" length="95.61"/>
+        <access friendlyPos="true" lane="47800678#5_0" pos="8.23" length="117.96"/>
+    </busStop>
+    <busStop id="347539134.8" lane="7124130#0_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Gouvernement">
+        <access friendlyPos="true" lane="-1167088889_0" pos="42.39" length="35.05"/>
+        <access friendlyPos="true" lane="1167088879#0_0" pos="19.48" length="34.20"/>
+        <access friendlyPos="true" lane="1167088879#1_0" pos="16.61" length="12.56"/>
+        <access friendlyPos="true" lane="1167088879#2_0" pos="0.00" length="45.10"/>
+        <access friendlyPos="true" lane="1167088888#0_0" pos="0.99" length="27.79"/>
+        <access friendlyPos="true" lane="1167088888#1_0" pos="0.00" length="28.83"/>
+        <access friendlyPos="true" lane="1167088889_0" pos="31.00" length="30.26"/>
+        <access friendlyPos="true" lane="128448305#0_0" pos="20.92" length="42.70"/>
+        <access friendlyPos="true" lane="128448305#1_0" pos="2.05" length="40.05"/>
+        <access friendlyPos="true" lane="128448305#2_0" pos="0.00" length="41.79"/>
+    </busStop>
+    <busStop id="347539134.9" lane="1148696772_0" startPos="38.14" endPos="53.14" friendlyPos="true" name="Maastricht, Bonnefantenmuseum">
+        <access friendlyPos="true" lane="-4839154#0_0" pos="0.20" length="96.45"/>
+        <access friendlyPos="true" lane="1149298091#1_0" pos="0.00" length="95.06"/>
+        <access friendlyPos="true" lane="1149298105_0" pos="1.68" length="93.94"/>
+        <access friendlyPos="true" lane="132085417#0_0" pos="26.14" length="74.61"/>
+        <access friendlyPos="true" lane="132085417#1_0" pos="30.14" length="52.75"/>
+        <access friendlyPos="true" lane="132085417#2_0" pos="36.14" length="29.23"/>
+        <access friendlyPos="true" lane="132085418_0" pos="0.00" length="74.74"/>
+        <access friendlyPos="true" lane="132085419_0" pos="0.00" length="58.34"/>
+        <access friendlyPos="true" lane="4839154#0_0" pos="0.00" length="92.01"/>
+        <access friendlyPos="true" lane="4839155#1_0" pos="29.19" length="82.34"/>
+    </busStop>
+    <busStop id="347539134.10" lane="1364013787_0" startPos="26.09" endPos="41.09" friendlyPos="true" name="Maastricht, Centre Céramique">
+        <access friendlyPos="true" lane="-570011216#0_0" pos="39.51" length="74.12"/>
+        <access friendlyPos="true" lane="1137187367#2_0" pos="1.23" length="74.58"/>
+        <access friendlyPos="true" lane="1256029072_0" pos="0.00" length="59.71"/>
+        <access friendlyPos="true" lane="1256029074_0" pos="0.00" length="33.01"/>
+        <access friendlyPos="true" lane="1365968894#1_0" pos="31.74" length="75.90"/>
+        <access friendlyPos="true" lane="1365968895#1_0" pos="35.03" length="73.74"/>
+        <access friendlyPos="true" lane="1365968895#2_0" pos="43.39" length="40.38"/>
+        <access friendlyPos="true" lane="190566300_0" pos="6.92" length="78.15"/>
+        <access friendlyPos="true" lane="423675335#2_0" pos="18.60" length="53.36"/>
+        <access friendlyPos="true" lane="570011222#0_0" pos="0.00" length="72.53"/>
+    </busStop>
+    <busStop id="347539134.11" lane="7126207#0_0" startPos="16.27" endPos="31.27" friendlyPos="true" name="Maastricht, Wilhelminasingel">
+        <access friendlyPos="true" lane="1068641781#4_0" pos="0.20" length="20.46"/>
+        <access friendlyPos="true" lane="1068641781#5_0" pos="0.00" length="22.71"/>
+        <access friendlyPos="true" lane="1445999502_0" pos="0.00" length="12.66"/>
+        <access friendlyPos="true" lane="1445999504#0_0" pos="0.00" length="17.86"/>
+        <access friendlyPos="true" lane="1445999504#1_0" pos="0.00" length="17.10"/>
+        <access friendlyPos="true" lane="32082123#3_0" pos="77.64" length="8.63"/>
+        <access friendlyPos="true" lane="32082123#4_0" pos="0.46" length="8.19"/>
+        <access friendlyPos="true" lane="32082123#5_0" pos="0.00" length="9.71"/>
+        <access friendlyPos="true" lane="978832407#0_0" pos="1.27" length="3.02"/>
+        <access friendlyPos="true" lane="978832407#1_0" pos="0.00" length="9.61"/>
+    </busStop>
+    <busStop id="347539134.12" lane="1413448854_0" startPos="17.12" endPos="32.12" friendlyPos="true" name="Maastricht, Station Maastricht"/>
+    <busStop id="347539136.0" lane="272834095#1_0" startPos="13.58" endPos="28.58" friendlyPos="true" name="Maastricht, Station Maastricht"/>
+    <busStop id="347539136.8" lane="-7128563#4_0" startPos="38.69" endPos="53.69" friendlyPos="true" name="Maastricht, Winkelcentrum/Belfort"/>
+    <busStop id="347539136.9" lane="-934951614#2_0" startPos="6.56" endPos="21.56" friendlyPos="true" name="Maastricht, Keurmeestersdreef west"/>
+    <busStop id="347539136.10" lane="-7128724#11_0" startPos="16.15" endPos="31.15" friendlyPos="true" name="Maastricht, Appiushof"/>
+    <busStop id="347539136.11" lane="-7128724#3_0" startPos="2.85" endPos="17.85" friendlyPos="true" name="Maastricht, Capitoolhof"/>
+    <busStop id="347539136.12" lane="-7129957#3_0" startPos="95.94" endPos="110.94" friendlyPos="true" name="Maastricht, Herculeshof"/>
+    <busStop id="347539136.13" lane="7129867_0" startPos="1.95" endPos="16.95" friendlyPos="true" name="Maastricht, Planetenhof">
+        <access friendlyPos="true" lane="-144319723#0_0" pos="0.00" length="50.19"/>
+        <access friendlyPos="true" lane="-144319723#1_0" pos="29.11" length="48.45"/>
+        <access friendlyPos="true" lane="-144319728#0_0" pos="16.06" length="39.40"/>
+        <access friendlyPos="true" lane="-7129285#0_0" pos="58.66" length="52.02"/>
+        <access friendlyPos="true" lane="-7129667_0" pos="0.00" length="55.18"/>
+        <access friendlyPos="true" lane="144319723#0_0" pos="0.20" length="45.59"/>
+        <access friendlyPos="true" lane="144319723#1_0" pos="0.00" length="43.64"/>
+        <access friendlyPos="true" lane="144319728#0_0" pos="13.99" length="44.19"/>
+        <access friendlyPos="true" lane="7129667_0" pos="0.20" length="51.08"/>
+        <access friendlyPos="true" lane="954981247#0_0" pos="0.60" length="23.49"/>
+    </busStop>
+    <busStop id="347539207.trimmed.0" lane="521184324#1_0" startPos="10.84" endPos="25.84" friendlyPos="true" name="Maastricht, Boschstraat/Markt"/>
+    <busStop id="347539209.3" lane="7125448#3_0" startPos="33.84" endPos="48.84" friendlyPos="true" name="Maastricht, Koningsplein"/>
+    <busStop id="347539209.4" lane="7125377#3_0" startPos="32.03" endPos="47.03" friendlyPos="true" name="Maastricht, Scharnerweg"/>
+    <busStop id="347539209.5" lane="1306027593#0_0" startPos="21.19" endPos="36.19" friendlyPos="true" name="Maastricht, Czaar Peterstraat"/>
+    <busStop id="347539209.6" lane="7125009_0" startPos="0.00" endPos="7.32" friendlyPos="true" name="Maastricht, Burg. Van Oppenstraat"/>
+    <busStop id="347539209.7" lane="644444882#2_0" startPos="16.71" endPos="31.71" friendlyPos="true" name="Maastricht, De Geusselt"/>
+    <busStop id="347539209.8" lane="217336306#2_0" startPos="82.35" endPos="97.35" friendlyPos="true" name="Maastricht, Geusseltbad"/>
+    <busStop id="347539209.9" lane="7124571#1_0" startPos="15.47" endPos="30.47" friendlyPos="true" name="Maastricht, Terblijterweg"/>
+    <busStop id="347539209.10" lane="7124307#0_0" startPos="3.97" endPos="18.97" friendlyPos="true" name="Maastricht, Withuisveld"/>
+    <busStop id="347539209.11" lane="6779926_0" startPos="2.98" endPos="17.98" friendlyPos="true" name="Maastricht, Peutgensweg"/>
+    <busStop id="347539209.12" lane="7124702#6_0" startPos="47.93" endPos="62.93" friendlyPos="true" name="Maastricht, Wagenlaan"/>
+    <busStop id="347539209.13" lane="7124694#0_0" startPos="4.96" endPos="19.96" friendlyPos="true" name="Maastricht, Gravenstraat"/>
+    <busStop id="347539209.14" lane="897679671#1_0" startPos="7.49" endPos="22.49" friendlyPos="true" name="Maastricht, Severenplein"/>
+    <busStop id="347539209.15" lane="-1460144456#1_0" startPos="0.00" endPos="11.54" friendlyPos="true" name="Maastricht, Beukenhoven"/>
+    <busStop id="347539209.16" lane="6779770#1_0" startPos="85.45" endPos="100.45" friendlyPos="true" name="Maastricht, Lindenplein"/>
+    <busStop id="347539210.1" lane="-7124727#0_0" startPos="4.41" endPos="19.41" friendlyPos="true" name="Maastricht, Ambyerstraat Noord"/>
+    <busStop id="347539210.2" lane="-7124694#0_0" startPos="4.96" endPos="19.96" friendlyPos="true" name="Maastricht, Gravenstraat"/>
+    <busStop id="347539210.3" lane="-7124702#6_0" startPos="51.15" endPos="66.15" friendlyPos="true" name="Maastricht, Wagenlaan"/>
+    <busStop id="347539210.4" lane="-6779926_0" startPos="2.40" endPos="17.40" friendlyPos="true" name="Maastricht, Peutgensweg"/>
+    <busStop id="347539210.5" lane="-7124307#1_0" startPos="89.57" endPos="104.57" friendlyPos="true" name="Maastricht, Withuisveld"/>
+    <busStop id="347539210.6" lane="7124748#1_0" startPos="28.60" endPos="43.60" friendlyPos="true" name="Maastricht, Terblijterweg">
+        <access friendlyPos="true" lane="-105460218_0" pos="29.68" length="57.80"/>
+        <access friendlyPos="true" lane="-27389889_0" pos="1.21" length="65.48"/>
+        <access friendlyPos="true" lane="-7124732#0_0" pos="0.00" length="55.66"/>
+        <access friendlyPos="true" lane="-7124732#1_0" pos="29.85" length="55.64"/>
+        <access friendlyPos="true" lane="27389889_0" pos="0.00" length="61.12"/>
+        <access friendlyPos="true" lane="526904891_0" pos="12.29" length="43.03"/>
+        <access friendlyPos="true" lane="526904892_0" pos="2.23" length="42.79"/>
+        <access friendlyPos="true" lane="526904893_0" pos="0.21" length="42.78"/>
+        <access friendlyPos="true" lane="7124732#0_0" pos="3.93" length="60.47"/>
+        <access friendlyPos="true" lane="7124732#1_0" pos="0.82" length="60.45"/>
+    </busStop>
+    <busStop id="347539210.7" lane="-217336306#2_0" startPos="25.29" endPos="40.29" friendlyPos="true" name="Maastricht, Geusseltbad"/>
+    <busStop id="347539210.8" lane="-644444882#2_0" startPos="11.10" endPos="26.10" friendlyPos="true" name="Maastricht, De Geusselt"/>
+    <busStop id="347539210.10" lane="-7125426#5_0" startPos="34.81" endPos="49.81" friendlyPos="true" name="Maastricht, Koning Clovisstraat"/>
+    <busStop id="347539210.11" lane="-7125377#3_0" startPos="34.05" endPos="49.05" friendlyPos="true" name="Maastricht, Scharnerweg"/>
+    <busStop id="347539210.12" lane="222142495#2_0" startPos="33.35" endPos="48.35" friendlyPos="true" name="Maastricht, Koningsplein"/>
+    <busStop id="347539210.17" lane="-570606744#0_0" startPos="0.00" endPos="1.92" friendlyPos="true" name="Maastricht, Boschstraat/Markt"/>
+    <busStop id="347539283.0" lane="7123250#2_0" startPos="10.11" endPos="25.11" friendlyPos="true" name="Maastricht, Forum MECC">
+        <access friendlyPos="true" lane="-557152987#3_0" pos="0.00" length="42.00"/>
+        <access friendlyPos="true" lane="116514934#1_0" pos="0.00" length="49.48"/>
+        <access friendlyPos="true" lane="27288311_0" pos="27.12" length="22.39"/>
+        <access friendlyPos="true" lane="47158122#1_0" pos="48.92" length="39.17"/>
+        <access friendlyPos="true" lane="557152987#3_0" pos="18.57" length="37.35"/>
+        <access friendlyPos="true" lane="571296271#1_0" pos="61.82" length="49.62"/>
+        <access friendlyPos="true" lane="571296271#2_0" pos="25.10" length="20.82"/>
+        <access friendlyPos="true" lane="589148385#0_0" pos="0.20" length="41.36"/>
+        <access friendlyPos="true" lane="589148385#1_0" pos="0.00" length="41.39"/>
+        <access friendlyPos="true" lane="908916424_0" pos="0.00" length="45.12"/>
+    </busStop>
+    <busStop id="347539283.1" lane="7123249#2_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Station Maastricht Randwyck"/>
+    <busStop id="347539283.2" lane="-7123041#0_0" startPos="28.10" endPos="43.10" friendlyPos="true" name="Maastricht, Burght/R. v. Heerstraat"/>
+    <busStop id="347539283.3" lane="7123328#2_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Nijverheidsweg"/>
+    <busStop id="347539283.4" lane="1148081775_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Sibemaweg"/>
+    <busStop id="347539283.13" lane="7127612#2_0" startPos="20.97" endPos="35.97" friendlyPos="true" name="Maastricht, Peter Huijssenslaan"/>
+    <busStop id="347539283.14" lane="-7127887#3_0" startPos="9.09" endPos="24.09" friendlyPos="true" name="Maastricht, Clavecymbelstr/Prestantstr"/>
+    <busStop id="347539283.15" lane="-895598015_0" startPos="41.40" endPos="56.40" friendlyPos="true" name="Maastricht, Clavecymbelstraat"/>
+    <busStop id="347539283.16" lane="-7127873#3_0" startPos="50.36" endPos="65.36" friendlyPos="true" name="Maastricht, Cantecleerstraat"/>
+    <busStop id="347539283.17" lane="7128080#4_0" startPos="21.25" endPos="36.25" friendlyPos="true" name="Maastricht, Malbergsingel"/>
+    <busStop id="347539283.18" lane="7129467#3_0" startPos="35.09" endPos="50.09" friendlyPos="true" name="Maastricht, Malbergplein"/>
+    <busStop id="347539283.19" lane="-27189522#10_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Schepelruwe"/>
+    <busStop id="347539283.20" lane="-27189522#0_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Pierebolruwe"/>
+    <busStop id="347539283.22" lane="-446834318#0_0" startPos="9.00" endPos="24.00" friendlyPos="true" name="Maastricht, Potteriestraat"/>
+    <busStop id="347539284.1" lane="31253575#0_0" startPos="8.76" endPos="23.76" friendlyPos="true" name="Maastricht, Gewantmakersdreef-Noord"/>
+    <busStop id="347539284.6" lane="-1219006469#4_0" startPos="21.40" endPos="36.40" friendlyPos="true" name="Maastricht, Ruttensingel/Asterstraat"/>
+    <busStop id="347539284.7" lane="-1149688571#1_0" startPos="2.11" endPos="17.11" friendlyPos="true" name="Maastricht, Ruttensingel zuid"/>
+    <busStop id="347539284.8" lane="549820523#3_0" startPos="17.93" endPos="32.93" friendlyPos="true" name="Maastricht, Tongerseplein">
+        <access friendlyPos="true" lane="-1149542905_0" pos="0.20" length="48.41"/>
+        <access friendlyPos="true" lane="-1186568309_0" pos="0.00" length="20.16"/>
+        <access friendlyPos="true" lane="107206970#0_0" pos="5.23" length="33.19"/>
+        <access friendlyPos="true" lane="107206970#1_0" pos="1.95" length="23.05"/>
+        <access friendlyPos="true" lane="107206970#2_0" pos="0.74" length="6.27"/>
+        <access friendlyPos="true" lane="1149542895_0" pos="0.20" length="28.93"/>
+        <access friendlyPos="true" lane="1149542904_0" pos="1.92" length="41.31"/>
+        <access friendlyPos="true" lane="1186568309_0" pos="56.97" length="17.19"/>
+        <access friendlyPos="true" lane="131357958_0" pos="172.26" length="25.32"/>
+        <access friendlyPos="true" lane="377073576#0_1" pos="5.58" length="12.96"/>
+    </busStop>
+    <busStop id="347539284.9" lane="7127376#1_0" startPos="15.38" endPos="30.38" friendlyPos="true" name="Maastricht, Calvariestraat"/>
+    <busStop id="347539284.10" lane="7126969#1_0" startPos="21.11" endPos="36.11" friendlyPos="true" name="Maastricht, Kommel"/>
+    <busStop id="347539284.11" lane="7126957#2_0" startPos="26.72" endPos="41.72" friendlyPos="true" name="Maastricht, Helmstraat"/>
+    <busStop id="347539284.17" lane="-1148081775_0" startPos="9.97" endPos="24.97" friendlyPos="true" name="Maastricht, Sibemaweg"/>
+    <busStop id="347539284.18" lane="-1148081755_0" startPos="25.25" endPos="40.25" friendlyPos="true" name="Maastricht, Nijverheidsweg"/>
+    <busStop id="347539284.19" lane="-7122736_0" startPos="28.24" endPos="43.24" friendlyPos="true" name="Maastricht, Burght/Demertstraat"/>
+    <busStop id="347539284.20" lane="-7123249#1_0" startPos="0.95" endPos="15.95" friendlyPos="true" name="Maastricht, Station Maastricht Randwyck"/>
+    <busStop id="347539284.21" lane="7123261#0_0" startPos="0.00" endPos="0.20" friendlyPos="true" name="Maastricht, Forum MECC">
+        <access friendlyPos="true" lane="-36289204#0_0" pos="4.48" length="51.06"/>
+        <access friendlyPos="true" lane="116514934#1_0" pos="0.00" length="40.31"/>
+        <access friendlyPos="true" lane="27288311_0" pos="29.96" length="7.32"/>
+        <access friendlyPos="true" lane="36289204#0_0" pos="0.00" length="55.71"/>
+        <access friendlyPos="true" lane="47158122#1_0" pos="45.69" length="24.28"/>
+        <access friendlyPos="true" lane="571296271#1_0" pos="61.82" length="38.42"/>
+        <access friendlyPos="true" lane="571296271#2_0" pos="21.77" length="5.98"/>
+        <access friendlyPos="true" lane="571296271#4_0" pos="0.00" length="65.42"/>
+        <access friendlyPos="true" lane="589148385#0_0" pos="0.20" length="40.67"/>
+        <access friendlyPos="true" lane="589148385#1_0" pos="6.76" length="36.07"/>
+    </busStop>
+    <busStop id="347539343.4" lane="131419553#2_0" startPos="6.87" endPos="21.87" friendlyPos="true" name="Maastricht, Bergerstraat/Bernhardlaan"/>
+    <busStop id="347539343.5" lane="7124528#2_0" startPos="3.13" endPos="18.13" friendlyPos="true" name="Maastricht, Bergerstraat/Vijverdal"/>
+    <busStop id="347539343.6" lane="-7124554#1_0" startPos="6.42" endPos="21.42" friendlyPos="true" name="Maastricht, Vijverdal"/>
+    <busStop id="347539343.7" lane="-7124554#0_0" startPos="94.97" endPos="109.97" friendlyPos="true" name="Maastricht, Bemelergrubbe"/>
+    <busStop id="347539343.8" lane="-932451744#0_0" startPos="28.28" endPos="43.28" friendlyPos="true" name="Maastricht, Doornlaan"/>
+    <busStop id="347539343.9" lane="526593833_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Bemelen, Oude Akerstraat"/>
+    <busStop id="347539344.0" lane="526593836_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Bemelen, Oude Akerstraat"/>
+    <busStop id="347539344.1" lane="932451744#1_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Doornlaan"/>
+    <busStop id="347539344.2" lane="7124554#0_0" startPos="30.67" endPos="45.67" friendlyPos="true" name="Maastricht, Bemelergrubbe"/>
+    <busStop id="347539344.3" lane="7124554#1_0" startPos="63.65" endPos="78.65" friendlyPos="true" name="Maastricht, Vijverdal"/>
+    <busStop id="347539344.4" lane="-7124528#1_0" startPos="22.63" endPos="37.63" friendlyPos="true" name="Maastricht, Bergerstraat/Vijverdal"/>
+    <busStop id="347539344.5" lane="-131419553#2_0" startPos="149.90" endPos="164.90" friendlyPos="true" name="Maastricht, Bergerstraat/Bernhardlaan"/>
+    <busStop id="347540373.0" lane="-6779670#1_0" startPos="18.47" endPos="33.47" friendlyPos="true" name="Meerssen, Op de Beukel"/>
+    <busStop id="347540373.1" lane="6779675#0_0" startPos="45.04" endPos="60.04" friendlyPos="true" name="Meerssen, Stella Maris">
+        <access friendlyPos="true" lane="-233113357_0" pos="48.97" length="39.09"/>
+        <access friendlyPos="true" lane="-647017174_0" pos="0.00" length="68.79"/>
+        <access friendlyPos="true" lane="-6779125#0_0" pos="70.41" length="34.29"/>
+        <access friendlyPos="true" lane="647017171#0_0" pos="50.67" length="45.23"/>
+        <access friendlyPos="true" lane="647017171#1_0" pos="5.79" length="32.77"/>
+        <access friendlyPos="true" lane="647017172_0" pos="0.00" length="46.57"/>
+        <access friendlyPos="true" lane="647017174_0" pos="2.83" length="70.64"/>
+        <access friendlyPos="true" lane="647017176_0" pos="22.02" length="39.18"/>
+        <access friendlyPos="true" lane="647017177_0" pos="5.61" length="40.07"/>
+        <access friendlyPos="true" lane="648267524#1_0" pos="3.98" length="29.49"/>
+    </busStop>
+    <busStop id="347540373.2" lane="226528796#1_0" startPos="24.50" endPos="39.50" friendlyPos="true" name="Meerssen, Station Meerssen"/>
+    <busStop id="347540376.1" lane="-6779675#0_0" startPos="42.93" endPos="57.93" friendlyPos="true" name="Meerssen, Stella Maris">
+        <access friendlyPos="true" lane="-233113357_0" pos="55.83" length="47.21"/>
+        <access friendlyPos="true" lane="-647017174_0" pos="0.00" length="48.06"/>
+        <access friendlyPos="true" lane="-6779125#0_0" pos="62.85" length="42.41"/>
+        <access friendlyPos="true" lane="647017171#0_0" pos="50.67" length="53.33"/>
+        <access friendlyPos="true" lane="647017171#1_0" pos="5.79" length="43.52"/>
+        <access friendlyPos="true" lane="647017172_0" pos="0.00" length="52.58"/>
+        <access friendlyPos="true" lane="647017174_0" pos="2.83" length="50.22"/>
+        <access friendlyPos="true" lane="647017176_0" pos="22.02" length="24.58"/>
+        <access friendlyPos="true" lane="647017177_0" pos="5.61" length="27.93"/>
+        <access friendlyPos="true" lane="648267524#1_0" pos="3.98" length="14.48"/>
+    </busStop>
+    <busStop id="347540376.2" lane="6779670#1_0" startPos="149.74" endPos="164.74" friendlyPos="true" name="Meerssen, Op de Beukel"/>
+    <busStop id="347540598.0" lane="389650746_0" startPos="2.54" endPos="17.54" friendlyPos="true" name="Eckelrade, Linderweg"/>
+    <busStop id="347540598.1" lane="6780452_0" startPos="278.93" endPos="293.93" friendlyPos="true" name="Gronsveld, Vroendalsweg"/>
+    <busStop id="347540598.2" lane="7122332#3_0" startPos="28.70" endPos="43.70" friendlyPos="true" name="Gronsveld, Rijksweg/Kampweg"/>
+    <busStop id="347540598.3" lane="7122712#5_0" startPos="0.00" endPos="10.25" friendlyPos="true" name="Maastricht, Rijksweg Eykelborg">
+        <access friendlyPos="true" lane="-857835900#0_0" pos="0.20" length="11.11"/>
+        <access friendlyPos="true" lane="-857835900#1_0" pos="5.40" length="14.63"/>
+        <access friendlyPos="true" lane="34589930#2_0" pos="37.06" length="25.76"/>
+        <access friendlyPos="true" lane="34589930#3_0" pos="0.20" length="24.75"/>
+        <access friendlyPos="true" lane="7122688#0_0" pos="0.14" length="59.38"/>
+        <access friendlyPos="true" lane="7122688#1_0" pos="0.00" length="59.48"/>
+        <access friendlyPos="true" lane="857835899#1_0" pos="40.51" length="28.11"/>
+        <access friendlyPos="true" lane="857835899#2_0" pos="0.00" length="22.79"/>
+        <access friendlyPos="true" lane="857835900#0_0" pos="0.00" length="6.50"/>
+        <access friendlyPos="true" lane="857835900#1_0" pos="0.00" length="11.48"/>
+    </busStop>
+    <busStop id="347540598.4" lane="446732769#1_0" startPos="34.84" endPos="49.84" friendlyPos="true" name="Maastricht, Langendaal"/>
+    <busStop id="347540601.8" lane="7123364#0_0" startPos="27.86" endPos="42.86" friendlyPos="true" name="Maastricht, Molensingel"/>
+    <busStop id="347540601.9" lane="7123086#1_0" startPos="136.77" endPos="151.77" friendlyPos="true" name="Maastricht, Oeslingerbaan"/>
+    <busStop id="347540601.10" lane="-7122712#2_0" startPos="35.03" endPos="50.03" friendlyPos="true" name="Maastricht, Rijksweg Eykelborg">
+        <access friendlyPos="true" lane="-7122688#0_0" pos="0.14" length="84.63"/>
+        <access friendlyPos="true" lane="-7122688#1_0" pos="0.66" length="85.33"/>
+        <access friendlyPos="true" lane="-78043842_0" pos="23.48" length="44.04"/>
+        <access friendlyPos="true" lane="34589930#0_0" pos="0.00" length="88.17"/>
+        <access friendlyPos="true" lane="34589993_0" pos="0.00" length="53.17"/>
+        <access friendlyPos="true" lane="7122447_0" pos="6.36" length="45.63"/>
+        <access friendlyPos="true" lane="7122463_0" pos="20.40" length="17.37"/>
+        <access friendlyPos="true" lane="7122464_0" pos="36.09" length="55.31"/>
+        <access friendlyPos="true" lane="7122474_0" pos="0.00" length="45.66"/>
+        <access friendlyPos="true" lane="78043842_0" pos="0.00" length="46.75"/>
+    </busStop>
+    <busStop id="347540601.11" lane="-7122332#1_0" startPos="31.08" endPos="46.08" friendlyPos="true" name="Gronsveld, Rijksweg/Kampweg"/>
+    <busStop id="347540601.12" lane="-6780452_0" startPos="19.60" endPos="34.60" friendlyPos="true" name="Gronsveld, Vroendalsweg"/>
+    <busStop id="347540601.13" lane="-538922517_0" startPos="10.71" endPos="25.71" friendlyPos="true" name="Eckelrade, Linderweg"/>
+    <busStop id="347541392.0" lane="1122482937_0" startPos="35.25" endPos="50.25" friendlyPos="true" name="Cadier en Keer, Limburgerstraat">
+        <access friendlyPos="true" lane="-1122482916_0" pos="2.53" length="42.81"/>
+        <access friendlyPos="true" lane="-1122482923_0" pos="0.20" length="46.80"/>
+        <access friendlyPos="true" lane="-56020744_0" pos="0.20" length="50.45"/>
+        <access friendlyPos="true" lane="-661126462#0_0" pos="4.65" length="58.24"/>
+        <access friendlyPos="true" lane="-6780403#0_0" pos="0.00" length="56.85"/>
+        <access friendlyPos="true" lane="-6780403#1_0" pos="10.61" length="39.80"/>
+        <access friendlyPos="true" lane="1122482916_0" pos="0.00" length="47.37"/>
+        <access friendlyPos="true" lane="1122482923_0" pos="0.00" length="54.47"/>
+        <access friendlyPos="true" lane="56020744_0" pos="0.00" length="55.17"/>
+        <access friendlyPos="true" lane="6780403#1_0" pos="17.62" length="44.61"/>
+    </busStop>
+    <busStop id="347541392.1" lane="1122309236#3_0" startPos="6.32" endPos="21.32" friendlyPos="true" name="Cadier en Keer, Kloosterpad">
+        <access friendlyPos="true" lane="-1122309218#0_0" pos="11.92" length="39.54"/>
+        <access friendlyPos="true" lane="-1122309218#1_0" pos="91.57" length="51.79"/>
+        <access friendlyPos="true" lane="-1122309219#0_0" pos="0.00" length="28.73"/>
+        <access friendlyPos="true" lane="-1122309219#1_0" pos="0.00" length="26.64"/>
+        <access friendlyPos="true" lane="1122309210_0" pos="0.93" length="12.41"/>
+        <access friendlyPos="true" lane="1122309218#0_0" pos="39.22" length="44.34"/>
+        <access friendlyPos="true" lane="1122309218#1_0" pos="0.00" length="55.23"/>
+        <access friendlyPos="true" lane="1122309219#0_0" pos="8.00" length="33.00"/>
+        <access friendlyPos="true" lane="1122309219#1_0" pos="0.20" length="31.18"/>
+        <access friendlyPos="true" lane="1122309222_0" pos="2.48" length="74.94"/>
+    </busStop>
+    <busStop id="347541392.2" lane="1122474125_0" startPos="78.17" endPos="93.17" friendlyPos="true" name="Maastricht, Oude Molenweg">
+        <access friendlyPos="true" lane="-1454940358#0_0" pos="142.92" length="61.43"/>
+        <access friendlyPos="true" lane="-526195568#1_0" pos="0.00" length="84.97"/>
+        <access friendlyPos="true" lane="-526561459#0_0" pos="0.20" length="72.94"/>
+        <access friendlyPos="true" lane="-526561459#1_0" pos="33.59" length="76.15"/>
+        <access friendlyPos="true" lane="1147763194_0" pos="0.00" length="76.99"/>
+        <access friendlyPos="true" lane="1147780541#1_0" pos="86.52" length="4.70"/>
+        <access friendlyPos="true" lane="1454940358#0_0" pos="6.13" length="64.47"/>
+        <access friendlyPos="true" lane="526195568#1_0" pos="5.46" length="89.15"/>
+        <access friendlyPos="true" lane="526561459#0_0" pos="0.00" length="77.49"/>
+        <access friendlyPos="true" lane="526561459#1_0" pos="0.00" length="80.52"/>
+    </busStop>
+    <busStop id="347541392.3" lane="277824677#1_0" startPos="33.60" endPos="48.60" friendlyPos="true" name="Maastricht, Akersteenweg">
+        <access friendlyPos="true" lane="-1147980745_0" pos="0.00" length="50.92"/>
+        <access friendlyPos="true" lane="1147980734#1_0" pos="0.00" length="27.17"/>
+        <access friendlyPos="true" lane="1147980742_0" pos="0.75" length="33.82"/>
+        <access friendlyPos="true" lane="70417670#1_0" pos="32.13" length="17.98"/>
+        <access friendlyPos="true" lane="70417671#0_0" pos="12.52" length="34.52"/>
+        <access friendlyPos="true" lane="70417671#1_0" pos="7.28" length="26.87"/>
+        <access friendlyPos="true" lane="7124250_0" pos="3.08" length="49.19"/>
+        <access friendlyPos="true" lane="7124457#1_0" pos="73.05" length="47.41"/>
+        <access friendlyPos="true" lane="7124457#2_0" pos="0.78" length="38.74"/>
+        <access friendlyPos="true" lane="7124457#3_0" pos="0.00" length="38.49"/>
+    </busStop>
+    <busStop id="347541393.4" lane="-277824677#1_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Akersteenweg">
+        <access friendlyPos="true" lane="-1147980745_0" pos="0.00" length="26.98"/>
+        <access friendlyPos="true" lane="-1147980746_0" pos="0.00" length="31.20"/>
+        <access friendlyPos="true" lane="1147980734#1_0" pos="0.83" length="44.80"/>
+        <access friendlyPos="true" lane="1147980742_0" pos="1.71" length="18.52"/>
+        <access friendlyPos="true" lane="1147980748_0" pos="58.22" length="31.60"/>
+        <access friendlyPos="true" lane="70417670#1_0" pos="21.81" length="38.13"/>
+        <access friendlyPos="true" lane="7124250_0" pos="3.08" length="26.56"/>
+        <access friendlyPos="true" lane="7124457#1_0" pos="73.05" length="22.02"/>
+        <access friendlyPos="true" lane="7124457#2_0" pos="0.00" length="20.38"/>
+        <access friendlyPos="true" lane="7124457#3_0" pos="0.00" length="25.45"/>
+    </busStop>
+    <busStop id="347541393.5" lane="-1147763191#1_0" startPos="27.64" endPos="42.64" friendlyPos="true" name="Maastricht, Oude Molenweg">
+        <access friendlyPos="true" lane="-526195568#1_0" pos="0.00" length="86.71"/>
+        <access friendlyPos="true" lane="1122474121_0" pos="0.20" length="12.89"/>
+        <access friendlyPos="true" lane="1122474126_0" pos="5.63" length="69.05"/>
+        <access friendlyPos="true" lane="1122474127_0" pos="3.35" length="77.03"/>
+        <access friendlyPos="true" lane="1122474128_0" pos="0.14" length="68.48"/>
+        <access friendlyPos="true" lane="1122474130_0" pos="0.00" length="79.22"/>
+        <access friendlyPos="true" lane="1147763194_0" pos="7.23" length="80.67"/>
+        <access friendlyPos="true" lane="1147763196_0" pos="5.93" length="72.64"/>
+        <access friendlyPos="true" lane="1147763197_0" pos="0.10" length="72.17"/>
+        <access friendlyPos="true" lane="526195568#1_0" pos="5.46" length="82.07"/>
+    </busStop>
+    <busStop id="347541393.6" lane="-1122309236#2_0" startPos="35.66" endPos="50.66" friendlyPos="true" name="Cadier en Keer, Kloosterpad">
+        <access friendlyPos="true" lane="-1122309218#0_0" pos="0.00" length="71.14"/>
+        <access friendlyPos="true" lane="-1122309218#1_0" pos="61.72" length="26.22"/>
+        <access friendlyPos="true" lane="-1122309219#0_0" pos="0.00" length="58.00"/>
+        <access friendlyPos="true" lane="-1122309219#1_0" pos="0.00" length="57.51"/>
+        <access friendlyPos="true" lane="1122309218#0_0" pos="53.06" length="70.75"/>
+        <access friendlyPos="true" lane="1122309218#1_0" pos="29.85" length="31.02"/>
+        <access friendlyPos="true" lane="1122309219#0_0" pos="8.00" length="53.26"/>
+        <access friendlyPos="true" lane="1122309219#1_0" pos="0.20" length="52.72"/>
+        <access friendlyPos="true" lane="1122309220_0" pos="1.78" length="17.18"/>
+        <access friendlyPos="true" lane="1122309222_0" pos="0.00" length="6.06"/>
+    </busStop>
+    <busStop id="347541393.7" lane="-1122482937_0" startPos="35.02" endPos="50.02" friendlyPos="true" name="Cadier en Keer, Limburgerstraat">
+        <access friendlyPos="true" lane="-337685904_0" pos="254.37" length="63.53"/>
+        <access friendlyPos="true" lane="-526014107_0" pos="0.00" length="69.83"/>
+        <access friendlyPos="true" lane="-661126462#0_0" pos="4.65" length="92.18"/>
+        <access friendlyPos="true" lane="-6780309_0" pos="0.20" length="75.26"/>
+        <access friendlyPos="true" lane="-6780403#0_0" pos="0.00" length="85.47"/>
+        <access friendlyPos="true" lane="-6780403#1_0" pos="19.53" length="81.00"/>
+        <access friendlyPos="true" lane="337685904_0" pos="19.06" length="58.73"/>
+        <access friendlyPos="true" lane="526014107_0" pos="6.76" length="65.38"/>
+        <access friendlyPos="true" lane="661126462#0_0" pos="0.00" length="93.27"/>
+        <access friendlyPos="true" lane="6780309_0" pos="0.00" length="70.64"/>
+    </busStop>
+    <busStop id="347538770.0" lane="7128887_0" startPos="23.77" endPos="38.77" friendlyPos="true" name="Maastricht, Vendelplein"/>
+    <busStop id="347538770.1" lane="-7128776#3_0" startPos="0.00" endPos="7.55" friendlyPos="true" name="Maastricht, Laathofruwe"/>
+    <busStop id="347538770.2" lane="-7129467#3_0" startPos="21.77" endPos="36.77" friendlyPos="true" name="Maastricht, Malbergplein"/>
+    <busStop id="347538770.3" lane="-7128080#4_0" startPos="24.95" endPos="39.95" friendlyPos="true" name="Maastricht, Malbergsingel"/>
+    <busStop id="347538770.4" lane="-70483637#2_0" startPos="11.11" endPos="26.11" friendlyPos="true" name="Maastricht, Malpertuisplein"/>
+    <busStop id="347538770.5" lane="-725075636#0_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Gentelaan"/>
+    <busStop id="347538770.6" lane="591632755#2_0" startPos="28.41" endPos="43.41" friendlyPos="true" name="Maastricht, Fagotstraat">
+        <access friendlyPos="true" lane="1018868629#0_0" pos="44.87" length="49.74"/>
+        <access friendlyPos="true" lane="1018868629#1_0" pos="0.82" length="41.72"/>
+        <access friendlyPos="true" lane="1018868630#0_0" pos="12.19" length="37.10"/>
+        <access friendlyPos="true" lane="1018868630#1_0" pos="7.15" length="32.33"/>
+        <access friendlyPos="true" lane="1501938707#0_0" pos="0.94" length="39.33"/>
+        <access friendlyPos="true" lane="1501938707#1_0" pos="0.00" length="37.62"/>
+        <access friendlyPos="true" lane="1501938707#2_0" pos="0.00" length="39.79"/>
+        <access friendlyPos="true" lane="1501938708#0_0" pos="0.00" length="53.41"/>
+        <access friendlyPos="true" lane="1501939758#0_0" pos="0.00" length="20.00"/>
+        <access friendlyPos="true" lane="1501939758#1_0" pos="0.00" length="25.74"/>
+    </busStop>
+    <busStop id="347538770.7" lane="-7127683#1_0" startPos="193.25" endPos="208.25" friendlyPos="true" name="Maastricht, Brusselseweg/Zuyd Hogeschool"/>
+    <busStop id="347538770.22" lane="7123067#1_0" startPos="6.74" endPos="21.74" friendlyPos="true" name="Maastricht, Langendaal">
+        <access friendlyPos="true" lane="-7122955_0" pos="0.00" length="41.60"/>
+        <access friendlyPos="true" lane="143878783_0" pos="0.00" length="48.96"/>
+        <access friendlyPos="true" lane="147460851_0" pos="134.24" length="44.67"/>
+        <access friendlyPos="true" lane="197794439_0" pos="0.00" length="38.83"/>
+        <access friendlyPos="true" lane="197794441_0" pos="4.15" length="39.49"/>
+        <access friendlyPos="true" lane="289988731_0" pos="3.66" length="34.92"/>
+        <access friendlyPos="true" lane="290001686_0" pos="161.43" length="8.34"/>
+        <access friendlyPos="true" lane="291124864_0" pos="20.88" length="45.34"/>
+        <access friendlyPos="true" lane="7122955_0" pos="44.11" length="36.82"/>
+        <access friendlyPos="true" lane="864210831_0" pos="0.00" length="38.09"/>
+    </busStop>
+    <busStop id="347538770.23" lane="-149731269#2_0" startPos="8.37" endPos="23.37" friendlyPos="true" name="Maastricht, Roserije"/>
+    <busStop id="347538770.24" lane="144545363_0" startPos="0.26" endPos="15.26" friendlyPos="true" name="Maastricht, Langendaal/Varensdaal">
+        <access friendlyPos="true" lane="-144545357#0_0" pos="0.47" length="27.28"/>
+        <access friendlyPos="true" lane="-144545357#1_0" pos="59.96" length="46.66"/>
+        <access friendlyPos="true" lane="-144545358_0" pos="2.62" length="21.81"/>
+        <access friendlyPos="true" lane="-147460849#7_0" pos="0.00" length="45.85"/>
+        <access friendlyPos="true" lane="-7122485#3_0" pos="7.70" length="34.11"/>
+        <access friendlyPos="true" lane="144545357#0_0" pos="0.00" length="31.15"/>
+        <access friendlyPos="true" lane="144545357#1_0" pos="0.00" length="48.74"/>
+        <access friendlyPos="true" lane="144545358_0" pos="15.63" length="26.61"/>
+        <access friendlyPos="true" lane="147460849#7_0" pos="2.45" length="47.91"/>
+        <access friendlyPos="true" lane="7122485#3_0" pos="52.20" length="29.31"/>
+    </busStop>
+    <busStop id="347538771.1" lane="149731269#2_0" startPos="8.39" endPos="23.39" friendlyPos="true" name="Maastricht, Roserije"/>
+    <busStop id="347538773.16" lane="910870887#2_0" startPos="1.58" endPos="16.58" friendlyPos="true" name="Maastricht, Via Regia/Dr. v. Kleefstraat">
+        <access friendlyPos="true" lane="-1248266313_0" pos="0.00" length="40.09"/>
+        <access friendlyPos="true" lane="-520341184#0_0" pos="22.59" length="27.69"/>
+        <access friendlyPos="true" lane="-7127237#2_0" pos="0.00" length="49.96"/>
+        <access friendlyPos="true" lane="-7128450_0" pos="6.73" length="48.59"/>
+        <access friendlyPos="true" lane="1248266313_0" pos="123.69" length="41.24"/>
+        <access friendlyPos="true" lane="1417492338#0_0" pos="0.00" length="55.62"/>
+        <access friendlyPos="true" lane="520341184#0_0" pos="0.00" length="27.60"/>
+        <access friendlyPos="true" lane="7127237#2_0" pos="80.05" length="47.14"/>
+        <access friendlyPos="true" lane="7128450_0" pos="0.00" length="45.61"/>
+        <access friendlyPos="true" lane="910870891_0" pos="0.00" length="49.26"/>
+    </busStop>
+    <busStop id="347538773.17" lane="7127683#1_0" startPos="42.93" endPos="57.93" friendlyPos="true" name="Maastricht, Brusselseweg/Zuyd Hogeschool"/>
+    <busStop id="347538773.18" lane="649477506#4_0" startPos="23.96" endPos="38.96" friendlyPos="true" name="Maastricht, Fagotstraat">
+        <access friendlyPos="true" lane="-497910603#0_0" pos="264.99" length="24.74"/>
+        <access friendlyPos="true" lane="-497910604_0" pos="17.57" length="14.43"/>
+        <access friendlyPos="true" lane="-497910605#0_0" pos="66.11" length="37.11"/>
+        <access friendlyPos="true" lane="-7127931#3_0" pos="0.00" length="45.46"/>
+        <access friendlyPos="true" lane="1501939760_0" pos="0.00" length="12.54"/>
+        <access friendlyPos="true" lane="1502469821#0_0" pos="0.00" length="42.23"/>
+        <access friendlyPos="true" lane="1502469821#1_0" pos="0.00" length="44.35"/>
+        <access friendlyPos="true" lane="497910603#0_0" pos="0.00" length="23.43"/>
+        <access friendlyPos="true" lane="497910604_0" pos="3.52" length="9.63"/>
+        <access friendlyPos="true" lane="497910605#0_0" pos="0.00" length="37.34"/>
+    </busStop>
+    <busStop id="347538773.19" lane="725075636#0_0" startPos="19.28" endPos="34.28" friendlyPos="true" name="Maastricht, Gentelaan"/>
+    <busStop id="347538773.20" lane="70483637#2_0" startPos="7.25" endPos="22.25" friendlyPos="true" name="Maastricht, Malpertuisplein"/>
+    <busStop id="347541704.0" lane="-39438960#0_0" startPos="0.76" endPos="15.76" friendlyPos="true" name="Bunde, Geuloord"/>
+    <busStop id="347541704.1" lane="570519699#1_0" startPos="0.00" endPos="9.63" friendlyPos="true" name="Bunde, Station Bunde">
+        <access friendlyPos="true" lane="-222234241#1_0" pos="24.13" length="38.16"/>
+        <access friendlyPos="true" lane="-570519696#0_0" pos="13.41" length="24.42"/>
+        <access friendlyPos="true" lane="-570519696#1_0" pos="3.40" length="36.90"/>
+        <access friendlyPos="true" lane="100146402#0_0" pos="0.00" length="25.82"/>
+        <access friendlyPos="true" lane="1490945168#0_0" pos="0.00" length="28.07"/>
+        <access friendlyPos="true" lane="1490945169#0_0" pos="6.51" length="24.04"/>
+        <access friendlyPos="true" lane="1490945169#1_0" pos="0.00" length="23.59"/>
+        <access friendlyPos="true" lane="389842170_0" pos="208.44" length="6.63"/>
+        <access friendlyPos="true" lane="570519696#0_0" pos="23.47" length="19.62"/>
+        <access friendlyPos="true" lane="570519696#1_0" pos="0.00" length="33.88"/>
+    </busStop>
+    <busStop id="347541704.2" lane="-7130180#0_0" startPos="0.00" endPos="0.20" friendlyPos="true" name="Bunde, Sint Agnesplein"/>
+    <busStop id="347541704.3" lane="6779710_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Meerssen, Viaduct"/>
+    <busStop id="347541704.4" lane="-6779565#4_0" startPos="65.79" endPos="80.79" friendlyPos="true" name="Meerssen, Bunderstraat"/>
+    <busStop id="347541704.5" lane="-633086356_0" startPos="14.31" endPos="29.31" friendlyPos="true" name="Meerssen, Montfortlaan"/>
+    <busStop id="347541707.1" lane="633086356_0" startPos="4.84" endPos="19.84" friendlyPos="true" name="Meerssen, Montfortlaan"/>
+    <busStop id="347541707.2" lane="6779565#4_0" startPos="33.53" endPos="48.53" friendlyPos="true" name="Meerssen, Bunderstraat"/>
+    <busStop id="347541707.3" lane="6779565#8_0" startPos="83.01" endPos="98.01" friendlyPos="true" name="Meerssen, Viaduct"/>
+    <busStop id="347541707.6" lane="39438960#0_0" startPos="47.64" endPos="62.64" friendlyPos="true" name="Bunde, Geuloord"/>
+    <busStop id="347538920.0" lane="1460144440_0" startPos="7.65" endPos="22.65" friendlyPos="true" name="Maastricht, Pergamijndonk">
+        <access friendlyPos="true" lane="-1460144437_0" pos="0.00" length="12.84"/>
+        <access friendlyPos="true" lane="-446732774#0_0" pos="89.56" length="15.72"/>
+        <access friendlyPos="true" lane="-7127799_0" pos="0.00" length="48.26"/>
+        <access friendlyPos="true" lane="-7127976#1_0" pos="0.00" length="58.84"/>
+        <access friendlyPos="true" lane="-7128035_0" pos="85.20" length="44.76"/>
+        <access friendlyPos="true" lane="1460144437_0" pos="21.26" length="8.35"/>
+        <access friendlyPos="true" lane="446732774#0_0" pos="0.00" length="12.35"/>
+        <access friendlyPos="true" lane="7127799_0" pos="43.41" length="52.75"/>
+        <access friendlyPos="true" lane="7127976#1_0" pos="80.88" length="57.99"/>
+        <access friendlyPos="true" lane="7128035_0" pos="0.00" length="49.51"/>
+    </busStop>
+    <busStop id="347538920.1" lane="-7128049#2_0" startPos="36.43" endPos="51.43" friendlyPos="true" name="Maastricht, Vezeldonk"/>
+    <busStop id="347538920.2" lane="-143878753#2_0" startPos="10.53" endPos="25.53" friendlyPos="true" name="Maastricht, Arrestruwe"/>
+    <busStop id="347538920.21" lane="-1082093639#0_0" startPos="22.65" endPos="37.65" friendlyPos="true" name="Maastricht, Scharn Kerk"/>
+    <busStop id="347538920.22" lane="-7124211#5_0" startPos="9.35" endPos="24.35" friendlyPos="true" name="Maastricht, Burgemeester Cortenstraat"/>
+    <busStop id="347538920.23" lane="-7124531#4_0" startPos="23.19" endPos="38.19" friendlyPos="true" name="Maastricht, Dorpstraat/De Leim"/>
+    <busStop id="347538920.24" lane="-7123068#3_0" startPos="7.00" endPos="22.00" friendlyPos="true" name="Maastricht, Dorpstraat/Kerk"/>
+    <busStop id="347538920.25" lane="-289978232_0" startPos="18.53" endPos="33.53" friendlyPos="true" name="Maastricht, Rijksweg/Veldstraat"/>
+    <busStop id="347538920.26" lane="-7122902#3_0" startPos="0.00" endPos="2.68" friendlyPos="true" name="Maastricht, Weerhuysgaard"/>
+    <busStop id="347538920.27" lane="-7122921#1_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Drenckgaard"/>
+    <busStop id="347538921.2" lane="864210832#0_0" startPos="13.93" endPos="28.93" friendlyPos="true" name="Maastricht, Langendaal">
+        <access friendlyPos="true" lane="143878783_0" pos="0.00" length="47.51"/>
+        <access friendlyPos="true" lane="147460851_0" pos="134.24" length="30.10"/>
+        <access friendlyPos="true" lane="197794439_0" pos="1.87" length="44.42"/>
+        <access friendlyPos="true" lane="197794441_0" pos="4.15" length="52.95"/>
+        <access friendlyPos="true" lane="289988731_0" pos="4.25" length="60.28"/>
+        <access friendlyPos="true" lane="290001686_0" pos="161.43" length="36.71"/>
+        <access friendlyPos="true" lane="291124864_0" pos="25.98" length="17.20"/>
+        <access friendlyPos="true" lane="316352781#1_0" pos="202.88" length="48.13"/>
+        <access friendlyPos="true" lane="316352781#2_0" pos="0.20" length="45.80"/>
+        <access friendlyPos="true" lane="864210831_0" pos="0.00" length="34.98"/>
+    </busStop>
+    <busStop id="347538921.3" lane="7122771_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Drenckgaard"/>
+    <busStop id="347538921.4" lane="336858401_0" startPos="0.52" endPos="15.52" friendlyPos="true" name="Maastricht, Weerhuysgaard"/>
+    <busStop id="347538921.5" lane="7123068#0_0" startPos="21.05" endPos="36.05" friendlyPos="true" name="Maastricht, Rijksweg/Veldstraat"/>
+    <busStop id="347538921.6" lane="7123068#4_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Dorpstraat/Kerk"/>
+    <busStop id="347538921.7" lane="7124531#4_0" startPos="26.23" endPos="41.23" friendlyPos="true" name="Maastricht, Dorpstraat/De Leim"/>
+    <busStop id="347538921.8" lane="7124211#6_0" startPos="15.98" endPos="30.98" friendlyPos="true" name="Maastricht, Burgemeester Cortenstraat"/>
+    <busStop id="347538921.9" lane="7124224#5_0" startPos="50.02" endPos="65.02" friendlyPos="true" name="Maastricht, Scharn Kerk"/>
+    <busStop id="347538923.16" lane="143878753#4_0" startPos="2.94" endPos="17.94" friendlyPos="true" name="Maastricht, Arrestruwe"/>
+    <busStop id="347538923.17" lane="-31566379#3_0" startPos="3.97" endPos="18.97" friendlyPos="true" name="Maastricht, Papyrussingel">
+        <access friendlyPos="true" lane="-1248126531#3_0" pos="0.00" length="25.84"/>
+        <access friendlyPos="true" lane="-1248126531#4_0" pos="0.00" length="22.48"/>
+        <access friendlyPos="true" lane="-7128021#0_0" pos="0.20" length="25.75"/>
+        <access friendlyPos="true" lane="-7128021#1_0" pos="28.74" length="30.58"/>
+        <access friendlyPos="true" lane="1242267566#4_0" pos="72.33" length="28.15"/>
+        <access friendlyPos="true" lane="1242267566#5_0" pos="7.94" length="10.75"/>
+        <access friendlyPos="true" lane="1248126531#3_0" pos="14.32" length="22.02"/>
+        <access friendlyPos="true" lane="1248126531#4_0" pos="0.10" length="17.94"/>
+        <access friendlyPos="true" lane="7128021#0_0" pos="0.00" length="21.94"/>
+        <access friendlyPos="true" lane="7128021#1_0" pos="0.00" length="27.48"/>
+    </busStop>
+    <busStop id="347539066.5" lane="7124410#4_0" startPos="22.82" endPos="37.82" friendlyPos="true" name="Maastricht, Burg. Cortenstraat/Padualaan"/>
+    <busStop id="347539066.7" lane="6778835#0_0" startPos="22.39" endPos="37.39" friendlyPos="true" name="Maastricht, Hoeve Rasberg"/>
+    <busStop id="347539067.4" lane="185518329_0" startPos="17.84" endPos="32.84" friendlyPos="true" name="Maastricht, Vrijthof"/>
+    <busStop id="347539067.5" lane="7126962_0" startPos="16.02" endPos="31.02" friendlyPos="true" name="Maastricht, Bouillonstraat"/>
+    <busStop id="347539067.6" lane="-31138878#3_0" startPos="8.07" endPos="23.07" friendlyPos="true" name="Maastricht, Tongersestraat"/>
+    <busStop id="347539067.7" lane="214164532_0" startPos="30.71" endPos="45.71" friendlyPos="true" name="Maastricht, Cannerplein"/>
+    <busStop id="347539067.8" lane="1149688570_0" startPos="24.67" endPos="39.67" friendlyPos="true" name="Maastricht, Ruttensingel zuid"/>
+    <busStop id="347539067.9" lane="1219006469#4_0" startPos="23.07" endPos="38.07" friendlyPos="true" name="Maastricht, Ruttensingel/Asterstraat"/>
+    <busStop id="347539067.10" lane="7127129#0_0" startPos="24.67" endPos="39.67" friendlyPos="true" name="Maastricht, Via Regia/St. Annadal">
+        <access friendlyPos="true" lane="1159150299_0" pos="0.00" length="36.04"/>
+        <access friendlyPos="true" lane="1443734820_0" pos="5.34" length="2.14"/>
+        <access friendlyPos="true" lane="229915457#0_0" pos="10.25" length="13.79"/>
+        <access friendlyPos="true" lane="229915457#1_0" pos="0.00" length="16.75"/>
+        <access friendlyPos="true" lane="229915457#2_0" pos="0.00" length="20.89"/>
+        <access friendlyPos="true" lane="7127134#0_0" pos="7.17" length="35.79"/>
+        <access friendlyPos="true" lane="7127134#1_0" pos="15.02" length="21.78"/>
+        <access friendlyPos="true" lane="7127226#0_0" pos="76.70" length="25.30"/>
+        <access friendlyPos="true" lane="7127226#1_0" pos="0.00" length="27.62"/>
+        <access friendlyPos="true" lane="7127226#2_0" pos="0.00" length="33.86"/>
+    </busStop>
+    <busStop id="347539067.13" lane="-31253575#0_0" startPos="35.13" endPos="50.13" friendlyPos="true" name="Maastricht, Gewantmakersdreef-Noord"/>
+    <busStop id="347539067.14" lane="446834318#1_0" startPos="5.38" endPos="20.38" friendlyPos="true" name="Maastricht, Potteriestraat"/>
+    <busStop id="347539068.2" lane="27189522#0_0" startPos="6.54" endPos="21.54" friendlyPos="true" name="Maastricht, Pierebolruwe"/>
+    <busStop id="347539068.3" lane="27189522#11_0" startPos="1.55" endPos="16.55" friendlyPos="true" name="Maastricht, Schepelruwe"/>
+    <busStop id="347539068.6" lane="7127873#3_0" startPos="30.42" endPos="45.42" friendlyPos="true" name="Maastricht, Cantecleerstraat"/>
+    <busStop id="347539068.7" lane="895598015_0" startPos="52.75" endPos="67.75" friendlyPos="true" name="Maastricht, Clavecymbelstraat"/>
+    <busStop id="347539068.8" lane="7127887#3_0" startPos="20.68" endPos="35.68" friendlyPos="true" name="Maastricht, Clavecymbelstr/Prestantstr"/>
+    <busStop id="347539068.9" lane="7127620#4_0" startPos="18.44" endPos="33.44" friendlyPos="true" name="Maastricht, Peter Huijssenslaan"/>
+    <busStop id="347539069.0" lane="-6778835#0_0" startPos="462.79" endPos="477.79" friendlyPos="true" name="Maastricht, Hoeve Rasberg"/>
+    <busStop id="347539069.2" lane="-7124410#4_0" startPos="6.96" endPos="21.96" friendlyPos="true" name="Maastricht, Burg. Cortenstraat/Padualaan"/>
+    <busStop id="347539522.0" lane="148641155_0" startPos="3.92" endPos="18.92" friendlyPos="true" name="Maastricht, Meutestraat"/>
+    <busStop id="347539522.1" lane="-31644193_0" startPos="69.53" endPos="84.53" friendlyPos="true" name="Maastricht, Drijversstraat"/>
+    <busStop id="347539522.2" lane="616655608_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Bosscherweg/v. Eijckstraat">
+        <access friendlyPos="true" lane="-7126543#0_0" pos="0.20" length="40.22"/>
+        <access friendlyPos="true" lane="-7126543#1_0" pos="41.41" length="42.98"/>
+        <access friendlyPos="true" lane="-7126549#0_0" pos="9.85" length="35.86"/>
+        <access friendlyPos="true" lane="1257799683_0" pos="72.71" length="37.41"/>
+        <access friendlyPos="true" lane="530329733#1_0" pos="0.20" length="39.20"/>
+        <access friendlyPos="true" lane="530329733#2_0" pos="0.23" length="36.52"/>
+        <access friendlyPos="true" lane="530329733#3_0" pos="0.00" length="35.63"/>
+        <access friendlyPos="true" lane="7126543#0_0" pos="0.00" length="39.09"/>
+        <access friendlyPos="true" lane="7126543#1_0" pos="0.00" length="41.89"/>
+        <access friendlyPos="true" lane="7126549#0_0" pos="0.00" length="40.13"/>
+    </busStop>
+    <busStop id="347539522.8" lane="7123778#1_0" startPos="13.79" endPos="28.79" friendlyPos="true" name="Maastricht, St. Lambertuslaan"/>
+    <busStop id="347539522.9" lane="-7123719#1_0" startPos="68.82" endPos="83.82" friendlyPos="true" name="Maastricht, Glacisweg"/>
+    <busStop id="347539522.10" lane="-383367252_0" startPos="25.86" endPos="40.86" friendlyPos="true" name="Maastricht, Sint Pietersberg"/>
+    <busStop id="347539522.11" lane="-7123603#2_0" startPos="61.94" endPos="76.94" friendlyPos="true" name="Maastricht, Jekerweg"/>
+    <busStop id="347539522.12" lane="-7123603#0_0" startPos="157.54" endPos="172.54" friendlyPos="true" name="Maastricht, Mergelweg/Sportpark"/>
+    <busStop id="347539523.0" lane="1349210072_0" startPos="2.03" endPos="17.03" friendlyPos="true" name="Maastricht, Mergelweg/Sportpark"/>
+    <busStop id="347539523.1" lane="7123603#2_0" startPos="108.14" endPos="123.14" friendlyPos="true" name="Maastricht, Jekerweg"/>
+    <busStop id="347539523.2" lane="7123719#1_0" startPos="8.65" endPos="23.65" friendlyPos="true" name="Maastricht, Glacisweg"/>
+    <busStop id="347539523.3" lane="-7123778#1_0" startPos="30.08" endPos="45.08" friendlyPos="true" name="Maastricht, St. Lambertuslaan"/>
+    <busStop id="347539523.4" lane="7124147#2_0" startPos="10.17" endPos="25.17" friendlyPos="true" name="Maastricht, Parkweg">
+        <access friendlyPos="true" lane="1149007827_0" pos="106.81" length="43.44"/>
+        <access friendlyPos="true" lane="1149007870_0" pos="0.94" length="69.92"/>
+        <access friendlyPos="true" lane="1149298180#0_0" pos="8.64" length="58.88"/>
+        <access friendlyPos="true" lane="1149298180#1_0" pos="0.00" length="59.08"/>
+        <access friendlyPos="true" lane="1149298180#2_0" pos="0.00" length="64.12"/>
+        <access friendlyPos="true" lane="174434858#0_0" pos="105.21" length="25.00"/>
+        <access friendlyPos="true" lane="174434858#1_0" pos="0.00" length="60.04"/>
+        <access friendlyPos="true" lane="174434858#2_0" pos="0.00" length="65.14"/>
+        <access friendlyPos="true" lane="7123789#1_0" pos="4.78" length="70.11"/>
+        <access friendlyPos="true" lane="738286390_0" pos="14.58" length="18.70"/>
+    </busStop>
+    <busStop id="347539523.10" lane="1257767481#0_0" startPos="83.05" endPos="98.05" friendlyPos="true" name="Maastricht, Bosscherweg/v. Eijckstraat">
+        <access friendlyPos="true" lane="-7126543#0_0" pos="0.20" length="30.20"/>
+        <access friendlyPos="true" lane="-7126549#0_0" pos="1.94" length="15.02"/>
+        <access friendlyPos="true" lane="-7126549#1_0" pos="13.64" length="18.27"/>
+        <access friendlyPos="true" lane="530329733#0_0" pos="0.54" length="11.65"/>
+        <access friendlyPos="true" lane="530329733#1_0" pos="0.01" length="6.64"/>
+        <access friendlyPos="true" lane="530329733#2_0" pos="0.00" length="10.46"/>
+        <access friendlyPos="true" lane="530329733#3_0" pos="0.00" length="18.62"/>
+        <access friendlyPos="true" lane="7126543#0_0" pos="0.00" length="33.33"/>
+        <access friendlyPos="true" lane="7126549#0_0" pos="7.91" length="19.81"/>
+        <access friendlyPos="true" lane="7126549#1_0" pos="0.00" length="22.39"/>
+    </busStop>
+    <busStop id="347539523.11" lane="-148641158#3_0" startPos="15.50" endPos="30.50" friendlyPos="true" name="Maastricht, Pastoor Moormanstraat"/>
+    <busStop id="347538995.0" lane="26992217_0" startPos="0.00" endPos="10.01" friendlyPos="true" name="Maastricht, Mgr. Vranckenplein"/>
+    <busStop id="347538995.1" lane="7129963#8_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Medoclaan/Emilionlaan"/>
+    <busStop id="347538995.2" lane="7129963#19_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Medoclaan/Campagne"/>
+    <busStop id="347538995.3" lane="-144158784#0_0" startPos="23.63" endPos="38.63" friendlyPos="true" name="Maastricht, Aramislaan"/>
+    <busStop id="347538995.4" lane="7129662#0_0" startPos="50.20" endPos="65.20" friendlyPos="true" name="Maastricht, Cannerweg/Gerlachus"/>
+    <busStop id="347538995.5" lane="40271394#2_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Cannerweg/Cannerplein"/>
+    <busStop id="347538995.14" lane="561364297#5_0" startPos="5.51" endPos="20.51" friendlyPos="true" name="Maastricht, Voltastraat"/>
+    <busStop id="347538995.15" lane="-7124759_0" startPos="11.99" endPos="26.99" friendlyPos="true" name="Maastricht, Old Hickoryplein"/>
+    <busStop id="347538995.16" lane="-7124755#0_0" startPos="128.66" endPos="143.66" friendlyPos="true" name="Maastricht, Meerssenerweg/Mosa"/>
+    <busStop id="347538995.17" lane="7125073#0_0" startPos="60.86" endPos="75.86" friendlyPos="true" name="Maastricht, Meerssenerweg"/>
+    <busStop id="347538995.18" lane="521184326#1_0" startPos="17.32" endPos="32.32" friendlyPos="true" name="Maastricht, Kemenadeplein"/>
+    <busStop id="347538995.19" lane="7125067#0_0" startPos="114.49" endPos="129.49" friendlyPos="true" name="Maastricht, Meerssenerweg/Miradorplein">
+        <access friendlyPos="true" lane="-520522655_0" pos="0.00" length="42.58"/>
+        <access friendlyPos="true" lane="-53047865#1_0" pos="0.00" length="44.57"/>
+        <access friendlyPos="true" lane="-7124824#0_0" pos="35.47" length="48.83"/>
+        <access friendlyPos="true" lane="1460144375_0" pos="2.86" length="13.98"/>
+        <access friendlyPos="true" lane="520522655_0" pos="0.20" length="37.82"/>
+        <access friendlyPos="true" lane="53047865#1_0" pos="73.41" length="40.98"/>
+        <access friendlyPos="true" lane="7124824#0_0" pos="30.71" length="44.04"/>
+        <access friendlyPos="true" lane="7124984#3_0" pos="5.75" length="64.09"/>
+        <access friendlyPos="true" lane="7125032#0_0" pos="29.02" length="23.65"/>
+        <access friendlyPos="true" lane="7125032#1_0" pos="0.60" length="22.08"/>
+    </busStop>
+    <busStop id="347538995.20" lane="482825010_0" startPos="26.45" endPos="41.45" friendlyPos="true" name="Maastricht, P+R Noord"/>
+    <busStop id="347538996.0" lane="1131949172#1_0" startPos="15.65" endPos="30.65" friendlyPos="true" name="Maastricht, P+R Noord"/>
+    <busStop id="347538996.1" lane="-7124951_0" startPos="31.54" endPos="46.54" friendlyPos="true" name="Maastricht, Miradorplein"/>
+    <busStop id="347538996.2" lane="-7124975#1_0" startPos="3.45" endPos="18.45" friendlyPos="true" name="Maastricht, Kasteel Erensteinstraat"/>
+    <busStop id="347538996.3" lane="-7125073#2_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Kemenadeplein"/>
+    <busStop id="347538996.4" lane="7125069#0_0" startPos="5.62" endPos="20.62" friendlyPos="true" name="Maastricht, Meerssenerweg">
+        <access friendlyPos="true" lane="-7124993#0_0" pos="0.00" length="47.17"/>
+        <access friendlyPos="true" lane="-7124993#1_0" pos="0.00" length="42.37"/>
+        <access friendlyPos="true" lane="-7124993#2_0" pos="51.93" length="40.04"/>
+        <access friendlyPos="true" lane="-7125073#0_0" pos="75.66" length="27.73"/>
+        <access friendlyPos="true" lane="1016849165_0" pos="7.92" length="32.85"/>
+        <access friendlyPos="true" lane="7124904_0" pos="13.48" length="39.75"/>
+        <access friendlyPos="true" lane="7124993#0_0" pos="0.20" length="43.15"/>
+        <access friendlyPos="true" lane="7124993#1_0" pos="0.20" length="37.86"/>
+        <access friendlyPos="true" lane="7124993#2_0" pos="4.54" length="35.23"/>
+        <access friendlyPos="true" lane="7125073#0_0" pos="0.00" length="31.15"/>
+    </busStop>
+    <busStop id="347538996.5" lane="7124755#0_0" startPos="122.08" endPos="137.08" friendlyPos="true" name="Maastricht, Meerssenerweg/Mosa"/>
+    <busStop id="347538996.6" lane="144011485_0" startPos="73.02" endPos="88.02" friendlyPos="true" name="Maastricht, Old Hickoryplein"/>
+    <busStop id="347538996.7" lane="545696484#1_0" startPos="9.28" endPos="24.28" friendlyPos="true" name="Maastricht, Voltastraat"/>
+    <busStop id="347538996.17" lane="1150128884_0" startPos="6.66" endPos="21.66" friendlyPos="true" name="Maastricht, Cannerplein"/>
+    <busStop id="347538996.18" lane="-7130059#3_0" startPos="9.38" endPos="24.38" friendlyPos="true" name="Maastricht, Bieslanderweg"/>
+    <busStop id="347538996.19" lane="112196105_0" startPos="24.82" endPos="39.82" friendlyPos="true" name="Maastricht, Aramislaan"/>
+    <busStop id="347538996.20" lane="-7129963#15_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Medoclaan/Campagne"/>
+    <busStop id="347538996.21" lane="-7129963#8_0" startPos="3.87" endPos="18.87" friendlyPos="true" name="Maastricht, Medoclaan/Emilionlaan"/>
+    <busStop id="347539379.1" lane="-7126419#2_0" startPos="15.23" endPos="30.23" friendlyPos="true" name="Maastricht, Franciscus Romanusweg"/>
+    <busStop id="347539379.2" lane="703950183#2_0" startPos="49.46" endPos="64.46" friendlyPos="true" name="Maastricht, W. Alexanderweg/Balijeweg">
+        <access friendlyPos="true" lane="-895271640#0_0" pos="0.00" length="32.45"/>
+        <access friendlyPos="true" lane="-895271640#1_0" pos="2.21" length="32.57"/>
+        <access friendlyPos="true" lane="1450227504#0_0" pos="2.88" length="18.27"/>
+        <access friendlyPos="true" lane="1450227504#1_0" pos="0.20" length="7.12"/>
+        <access friendlyPos="true" lane="1450227504#2_0" pos="0.00" length="5.81"/>
+        <access friendlyPos="true" lane="1450227506_0" pos="0.00" length="2.73"/>
+        <access friendlyPos="true" lane="1450227507#0_0" pos="0.00" length="24.94"/>
+        <access friendlyPos="true" lane="1450227507#1_0" pos="0.00" length="27.83"/>
+        <access friendlyPos="true" lane="895271640#0_0" pos="64.53" length="37.21"/>
+        <access friendlyPos="true" lane="895271640#1_0" pos="0.00" length="37.30"/>
+    </busStop>
+    <busStop id="347539379.3" lane="7125889#2_0" startPos="195.37" endPos="210.37" friendlyPos="true" name="Maastricht, Balijeweg/Ankerkade"/>
+    <busStop id="347539379.5" lane="7125862#5_0" startPos="7.87" endPos="22.87" friendlyPos="true" name="Borgharen, Middenstraat"/>
+    <busStop id="347539379.6" lane="1460144446#0_0" startPos="0.00" endPos="0.20" friendlyPos="true" name="Borgharen, Adam van Harenstraat"/>
+    <busStop id="347539379.7" lane="-7125720_0" startPos="75.97" endPos="90.97" friendlyPos="true" name="Borgharen, Trichtervoogdenstraat"/>
+    <busStop id="347539379.8" lane="136114142#0_0" startPos="354.02" endPos="369.02" friendlyPos="true" name="Borgharen, Wiegershof"/>
+    <busStop id="347539379.9" lane="7130364#4_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Itteren, Pasestraat"/>
+    <busStop id="347539379.10" lane="-7130340#0_0" startPos="32.59" endPos="47.59" friendlyPos="true" name="Itteren, Geneinde"/>
+    <busStop id="347539379.11" lane="-7130365#2_0" startPos="1.41" endPos="16.41" friendlyPos="true" name="Itteren, Op de Bos"/>
+    <busStop id="347539379.12" lane="7125672#0_0" startPos="278.34" endPos="293.34" friendlyPos="true" name="Itteren, Hartelstein"/>
+    <busStop id="347539379.13" lane="55463412#0_0" startPos="146.49" endPos="161.49" friendlyPos="true" name="Itteren, Meerssenhoven"/>
+    <busStop id="347539379.14" lane="-7130249#1_0" startPos="26.22" endPos="41.22" friendlyPos="true" name="Bunde, Beukenlaan"/>
+    <busStop id="347539379.15" lane="7125577#4_0" startPos="0.00" endPos="0.10" friendlyPos="true" name="Bunde, Kastanjelaan"/>
+    <busStop id="347539380.1" lane="-6777027_0" startPos="29.90" endPos="44.90" friendlyPos="true" name="Bunde, Kastanjelaan"/>
+    <busStop id="347539380.2" lane="7130249#4_0" startPos="4.38" endPos="19.38" friendlyPos="true" name="Bunde, Beukenlaan"/>
+    <busStop id="347539380.3" lane="-55463412#0_0" startPos="29.16" endPos="44.16" friendlyPos="true" name="Itteren, Meerssenhoven"/>
+    <busStop id="347539380.4" lane="-7125672#0_0" startPos="29.11" endPos="44.11" friendlyPos="true" name="Itteren, Hartelstein"/>
+    <busStop id="347539380.5" lane="7130365#4_0" startPos="8.15" endPos="23.15" friendlyPos="true" name="Itteren, Op de Bos"/>
+    <busStop id="347539380.6" lane="7130340#0_0" startPos="38.70" endPos="53.70" friendlyPos="true" name="Itteren, Geneinde"/>
+    <busStop id="347539380.7" lane="-7130367_0" startPos="6.11" endPos="21.11" friendlyPos="true" name="Itteren, Pasestraat"/>
+    <busStop id="347539380.8" lane="-136114142#0_0" startPos="17.93" endPos="32.93" friendlyPos="true" name="Borgharen, Wiegershof"/>
+    <busStop id="347539380.9" lane="7125720_0" startPos="21.73" endPos="36.73" friendlyPos="true" name="Borgharen, Trichtervoogdenstraat"/>
+    <busStop id="347539380.10" lane="-1460144446#0_0" startPos="0.00" endPos="9.62" friendlyPos="true" name="Borgharen, Adam van Harenstraat"/>
+    <busStop id="347539380.11" lane="-7125862#5_0" startPos="2.40" endPos="17.40" friendlyPos="true" name="Borgharen, Middenstraat"/>
+    <busStop id="347539380.12" lane="7125864#0_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Borgharen, Sluisdijk/Stuw"/>
+    <busStop id="347539380.13" lane="-7125889#2_0" startPos="40.37" endPos="55.37" friendlyPos="true" name="Maastricht, Balijeweg/Ankerkade"/>
+    <busStop id="347539380.14" lane="-602575713#0_0" startPos="4.25" endPos="19.25" friendlyPos="true" name="Maastricht, W. Alexanderweg/Balijeweg">
+        <access friendlyPos="true" lane="-7125889#0_0" pos="8.49" length="38.39"/>
+        <access friendlyPos="true" lane="-7125901#0_0" pos="71.99" length="50.68"/>
+        <access friendlyPos="true" lane="-895271640#1_0" pos="0.00" length="39.40"/>
+        <access friendlyPos="true" lane="1450227504#0_0" pos="0.00" length="4.71"/>
+        <access friendlyPos="true" lane="1450227504#1_0" pos="0.00" length="19.07"/>
+        <access friendlyPos="true" lane="1450227504#2_0" pos="0.00" length="25.12"/>
+        <access friendlyPos="true" lane="1450227506_0" pos="0.10" length="21.07"/>
+        <access friendlyPos="true" lane="1450227507#0_0" pos="0.00" length="1.74"/>
+        <access friendlyPos="true" lane="1450227507#1_0" pos="0.00" length="8.51"/>
+        <access friendlyPos="true" lane="7125889#0_0" pos="0.00" length="43.01"/>
+    </busStop>
+    <busStop id="347539380.15" lane="699049204#1_0" startPos="27.19" endPos="42.19" friendlyPos="true" name="Maastricht, Franciscus Romanusweg"/>
+    <busStop id="347539574.10" lane="-7130003_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Sauterneslaan"/>
+    <busStop id="347539574.12" lane="-656750761_0" startPos="39.56" endPos="54.56" friendlyPos="true" name="Maastricht, Jekermolenweg"/>
+    <busStop id="347539574.13" lane="-386834237#1_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Nekummerweg"/>
+    <busStop id="347539574.14" lane="-7130067_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Jezuïetenberg"/>
+    <busStop id="347539574.15" lane="-5122478_0" startPos="54.17" endPos="69.17" friendlyPos="true" name="Kanne, Statiestraat"/>
+    <busStop id="347539574.16" lane="38883438_0" startPos="2.02" endPos="17.02" friendlyPos="true" name="Kanne, Plaats"/>
+    <busStop id="347539575.1" lane="-38496598_0" startPos="41.22" endPos="56.22" friendlyPos="true" name="Kanne, Statiestraat"/>
+    <busStop id="347539575.2" lane="7130067_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Jezuïetenberg"/>
+    <busStop id="347539575.3" lane="386834237#1_0" startPos="89.91" endPos="104.91" friendlyPos="true" name="Maastricht, Nekummerweg"/>
+    <busStop id="347539575.4" lane="435582531#1_0" startPos="124.53" endPos="139.53" friendlyPos="true" name="Maastricht, Jekermolenweg"/>
+    <busStop id="347539575.6" lane="7130003_0" startPos="51.64" endPos="66.64" friendlyPos="true" name="Maastricht, Sauterneslaan"/>
+    <busStop id="347539604.1" lane="-7125978#0_0" startPos="87.94" endPos="102.94" friendlyPos="true" name="Maastricht, Duitsepoort"/>
+    <busStop id="347539604.2" lane="-7126018#2_0" startPos="69.99" endPos="84.99" friendlyPos="true" name="Maastricht, Baron van Hovellstraat"/>
+    <busStop id="347539604.3" lane="-1122305200#1_0" startPos="0.80" endPos="15.80" friendlyPos="true" name="Maastricht, Bloemenweg"/>
+    <busStop id="347539604.4" lane="58432053#1_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Endepolsdomein"/>
+    <busStop id="347539604.7" lane="-7123101#2_0" startPos="18.49" endPos="33.49" friendlyPos="true" name="Maastricht, Molensingel/Graanmolen"/>
+    <busStop id="347539604.8" lane="-7123574#3_0" startPos="15.02" endPos="30.02" friendlyPos="true" name="Maastricht, Molensingel/Malvabeemd"/>
+    <busStop id="347539604.9" lane="-7123574#2_0" startPos="88.30" endPos="103.30" friendlyPos="true" name="Maastricht, Molensingel/Slagmolen"/>
+    <busStop id="347539604.10" lane="23103698#5_0" startPos="12.63" endPos="27.63" friendlyPos="true" name="Maastricht, Schorsmolen"/>
+    <busStop id="347539605.0" lane="-23103698#4_0" startPos="19.90" endPos="34.90" friendlyPos="true" name="Maastricht, Schorsmolen"/>
+    <busStop id="347539605.1" lane="7123574#2_0" startPos="70.93" endPos="85.93" friendlyPos="true" name="Maastricht, Molensingel/Slagmolen"/>
+    <busStop id="347539605.2" lane="7123580#0_0" startPos="75.60" endPos="90.60" friendlyPos="true" name="Maastricht, Molensingel/Malvabeemd"/>
+    <busStop id="347539605.3" lane="7123101#2_0" startPos="32.78" endPos="47.78" friendlyPos="true" name="Maastricht, Molensingel/Graanmolen"/>
+    <busStop id="347539605.7" lane="7125289#2_0" startPos="0.00" endPos="6.97" friendlyPos="true" name="Maastricht, Bloemenweg"/>
+    <busStop id="347539605.8" lane="7126018#2_0" startPos="42.43" endPos="57.43" friendlyPos="true" name="Maastricht, Baron van Hovellstraat"/>
+    <busStop id="347539605.9" lane="7125978#0_0" startPos="52.90" endPos="67.90" friendlyPos="true" name="Maastricht, Duitsepoort"/>
+    <busStop id="347539831.4" lane="-163840642_0" startPos="24.90" endPos="39.90" friendlyPos="true" name="Meerssen, Molenveldweg"/>
+    <busStop id="347539831.5" lane="-6779667_0" startPos="139.06" endPos="154.06" friendlyPos="true" name="Rothem, Tussen de Bruggen"/>
+    <busStop id="347539831.6" lane="-377797471#1_0" startPos="12.98" endPos="27.98" friendlyPos="true" name="Rothem, Ambyerweg"/>
+    <busStop id="347539831.8" lane="7125583#0_0" startPos="79.89" endPos="94.89" friendlyPos="true" name="Maastricht, Jeruzalemweg"/>
+    <busStop id="347539831.9" lane="7125583#2_0" startPos="227.99" endPos="242.99" friendlyPos="true" name="Maastricht, Korvetweg"/>
+    <busStop id="347539834.3" lane="-7125583#2_0" startPos="20.66" endPos="35.66" friendlyPos="true" name="Maastricht, Korvetweg"/>
+    <busStop id="347539834.4" lane="-7125583#1_0" startPos="92.97" endPos="107.97" friendlyPos="true" name="Maastricht, Jeruzalemweg"/>
+    <busStop id="347539834.6" lane="282707721#1_0" startPos="0.00" endPos="7.29" friendlyPos="true" name="Rothem, Ambyerweg"/>
+    <busStop id="347539834.7" lane="6779667_0" startPos="104.58" endPos="119.58" friendlyPos="true" name="Rothem, Tussen de Bruggen"/>
+    <busStop id="347539834.8" lane="6779664#1_0" startPos="30.25" endPos="45.25" friendlyPos="true" name="Meerssen, Molenveldweg"/>
+    <busStop id="347539414.1" lane="-7125509_0" startPos="16.77" endPos="31.77" friendlyPos="true" name="Maastricht, W. Alexanderweg/Korvetweg"/>
+    <busStop id="347539414.8" lane="549820526_0" startPos="26.26" endPos="41.26" friendlyPos="true" name="Maastricht, Tongerseplein">
+        <access friendlyPos="true" lane="1149542941_0" pos="0.00" length="29.80"/>
+        <access friendlyPos="true" lane="1149542959_0" pos="0.00" length="34.79"/>
+        <access friendlyPos="true" lane="1149542960_0" pos="0.00" length="36.19"/>
+        <access friendlyPos="true" lane="1149542963#1_0" pos="0.20" length="40.44"/>
+        <access friendlyPos="true" lane="1149542964#1_0" pos="0.00" length="40.71"/>
+        <access friendlyPos="true" lane="1149542966_0" pos="22.22" length="5.21"/>
+        <access friendlyPos="true" lane="22376316_0" pos="50.03" length="22.55"/>
+        <access friendlyPos="true" lane="47252536#0_0" pos="0.00" length="41.30"/>
+        <access friendlyPos="true" lane="477198440_0" pos="29.94" length="20.89"/>
+        <access friendlyPos="true" lane="649995631#1_0" pos="0.00" length="41.12"/>
+    </busStop>
+    <busStop id="347539414.9" lane="1149542974#0_0" startPos="8.97" endPos="23.97" friendlyPos="true" name="Maastricht, Prins Bisschopsingel">
+        <access friendlyPos="true" lane="1149298120_0" pos="8.61" length="35.47"/>
+        <access friendlyPos="true" lane="1149298150_0" pos="0.20" length="21.71"/>
+        <access friendlyPos="true" lane="1149298151#1_0" pos="0.20" length="24.71"/>
+        <access friendlyPos="true" lane="1149298152#1_0" pos="0.20" length="25.13"/>
+        <access friendlyPos="true" lane="1169560273_0" pos="0.00" length="25.39"/>
+        <access friendlyPos="true" lane="291683829#3_0" pos="37.66" length="34.34"/>
+        <access friendlyPos="true" lane="860308765#1_0" pos="0.20" length="28.93"/>
+        <access friendlyPos="true" lane="860308766#1_0" pos="0.20" length="26.69"/>
+        <access friendlyPos="true" lane="860308767#1_0" pos="0.00" length="34.87"/>
+        <access friendlyPos="true" lane="860308770_0" pos="4.61" length="30.54"/>
+    </busStop>
+    <busStop id="347539415.6" lane="7127025#2_0" startPos="17.51" endPos="32.51" friendlyPos="true" name="Maastricht, Prins Bisschopsingel">
+        <access friendlyPos="true" lane="1149298120_0" pos="8.61" length="31.61"/>
+        <access friendlyPos="true" lane="1149298150_0" pos="0.20" length="38.06"/>
+        <access friendlyPos="true" lane="1149298151#1_0" pos="0.20" length="40.46"/>
+        <access friendlyPos="true" lane="1149298152#1_0" pos="0.20" length="41.72"/>
+        <access friendlyPos="true" lane="1169560273_0" pos="0.00" length="43.11"/>
+        <access friendlyPos="true" lane="860308765#1_0" pos="0.20" length="46.96"/>
+        <access friendlyPos="true" lane="860308766#1_0" pos="0.20" length="44.23"/>
+        <access friendlyPos="true" lane="860308767#1_0" pos="0.00" length="39.68"/>
+        <access friendlyPos="true" lane="860308767#2_0" pos="0.00" length="46.92"/>
+        <access friendlyPos="true" lane="860308770_0" pos="4.61" length="47.78"/>
+    </busStop>
+    <busStop id="347539415.13" lane="7125509_0" startPos="79.79" endPos="94.79" friendlyPos="true" name="Maastricht, W. Alexanderweg/Korvetweg"/>
+    <busStop id="347539419.0" lane="7123261#1_0" startPos="0.00" endPos="15.00" friendlyPos="true" name="Maastricht, Forum MECC">
+        <access friendlyPos="true" lane="-36289204#0_0" pos="4.48" length="51.06"/>
+        <access friendlyPos="true" lane="116514934#1_0" pos="0.00" length="40.31"/>
+        <access friendlyPos="true" lane="27288311_0" pos="29.96" length="7.32"/>
+        <access friendlyPos="true" lane="36289204#0_0" pos="0.00" length="55.71"/>
+        <access friendlyPos="true" lane="47158122#1_0" pos="45.69" length="24.28"/>
+        <access friendlyPos="true" lane="571296271#1_0" pos="61.82" length="38.42"/>
+        <access friendlyPos="true" lane="571296271#2_0" pos="21.77" length="5.98"/>
+        <access friendlyPos="true" lane="571296271#4_0" pos="0.00" length="65.42"/>
+        <access friendlyPos="true" lane="589148385#0_0" pos="0.20" length="40.67"/>
+        <access friendlyPos="true" lane="589148385#1_0" pos="6.76" length="36.07"/>
+    </busStop>
+    <trainStop id="313314991.0" lane="-549822017#1_0" startPos="0.00" endPos="200.00" friendlyPos="true" name="Maastricht">
+        <access friendlyPos="true" lane="-1248269314_0" pos="0.00" length="75.90"/>
+        <access friendlyPos="true" lane="-272834095#0_0" pos="0.00" length="76.94"/>
+        <access friendlyPos="true" lane="-480932090_0" pos="79.00" length="62.73"/>
+        <access friendlyPos="true" lane="1069919255#0_0" pos="0.00" length="77.74"/>
+        <access friendlyPos="true" lane="1069919255#1_0" pos="0.00" length="87.46"/>
+        <access friendlyPos="true" lane="1069919260#0_0" pos="10.03" length="82.72"/>
+        <access friendlyPos="true" lane="1248269313_0" pos="57.27" length="78.24"/>
+        <access friendlyPos="true" lane="1413448854_0" pos="32.12" length="73.21"/>
+        <access friendlyPos="true" lane="272834095#1_0" pos="20.05" length="57.93"/>
+        <access friendlyPos="true" lane="7126097_0" pos="97.19" length="33.38"/>
+    </trainStop>
+    <trainStop id="313317183.1" lane="549821990#0_0" startPos="0.00" endPos="110.00" friendlyPos="true" name="Maastricht">
+        <access friendlyPos="true" lane="1069919255#0_0" pos="0.00" length="64.16"/>
+        <access friendlyPos="true" lane="1069919255#1_0" pos="0.00" length="67.41"/>
+        <access friendlyPos="true" lane="1069919259_0" pos="6.60" length="32.21"/>
+        <access friendlyPos="true" lane="1069919260#0_0" pos="11.23" length="69.37"/>
+        <access friendlyPos="true" lane="1069919260#1_0" pos="13.35" length="43.95"/>
+        <access friendlyPos="true" lane="1446886281_0" pos="15.59" length="72.34"/>
+        <access friendlyPos="true" lane="315169157_0" pos="5.26" length="89.95"/>
+        <access friendlyPos="true" lane="315169158_0" pos="0.00" length="69.09"/>
+        <access friendlyPos="true" lane="43271374_0" pos="9.42" length="90.04"/>
+        <access friendlyPos="true" lane="448686603_0" pos="72.22" length="81.89"/>
+    </trainStop>
+    <trainStop id="313314873.1" lane="549822085#2_0" startPos="88.17" endPos="288.17" friendlyPos="true" name="Maastricht Randwyck">
+        <access friendlyPos="true" lane="-7123300#3_0" pos="80.62" length="21.98"/>
+        <access friendlyPos="true" lane="1043690188_0" pos="0.00" length="18.19"/>
+        <access friendlyPos="true" lane="1043690193#0_0" pos="2.63" length="18.63"/>
+        <access friendlyPos="true" lane="1043690193#2_0" pos="0.00" length="21.81"/>
+        <access friendlyPos="true" lane="1043690194#2_0" pos="0.73" length="42.71"/>
+        <access friendlyPos="true" lane="1043690197#1_0" pos="0.20" length="40.83"/>
+        <access friendlyPos="true" lane="1043690198_0" pos="2.50" length="42.71"/>
+        <access friendlyPos="true" lane="1069942938#1_0" pos="0.20" length="44.22"/>
+        <access friendlyPos="true" lane="36288221_0" pos="0.00" length="24.21"/>
+        <access friendlyPos="true" lane="7123300#3_0" pos="40.75" length="17.17"/>
+    </trainStop>
+    <trainStop id="338800115.1" lane="556515595#3_0" startPos="745.96" endPos="945.96" friendlyPos="true" name="Meerssen">
+        <access friendlyPos="true" lane="-1041360154_0" pos="27.19" length="38.73"/>
+        <access friendlyPos="true" lane="-1041360159#2_0" pos="5.41" length="45.41"/>
+        <access friendlyPos="true" lane="-233107452#0_0" pos="9.37" length="27.69"/>
+        <access friendlyPos="true" lane="-233150068#0_0" pos="76.70" length="20.54"/>
+        <access friendlyPos="true" lane="1041360153_0" pos="1.27" length="33.79"/>
+        <access friendlyPos="true" lane="1041360154_0" pos="0.00" length="36.46"/>
+        <access friendlyPos="true" lane="1041360158_0" pos="0.74" length="23.69"/>
+        <access friendlyPos="true" lane="1041360159#2_0" pos="0.00" length="42.41"/>
+        <access friendlyPos="true" lane="233107452#0_0" pos="0.00" length="29.17"/>
+        <access friendlyPos="true" lane="233150068#0_0" pos="56.44" length="25.35"/>
+    </trainStop>
+    <trainStop id="338805742.0" lane="-549822024#1_0" startPos="0.00" endPos="187.79" friendlyPos="true" name="Maastricht">
+        <access friendlyPos="true" lane="1069919255#0_0" pos="0.00" length="64.16"/>
+        <access friendlyPos="true" lane="1069919255#1_0" pos="0.00" length="67.41"/>
+        <access friendlyPos="true" lane="1069919259_0" pos="6.60" length="32.21"/>
+        <access friendlyPos="true" lane="1069919260#0_0" pos="11.23" length="69.37"/>
+        <access friendlyPos="true" lane="1069919260#1_0" pos="13.35" length="43.95"/>
+        <access friendlyPos="true" lane="1446886281_0" pos="15.59" length="72.34"/>
+        <access friendlyPos="true" lane="315169157_0" pos="5.26" length="89.95"/>
+        <access friendlyPos="true" lane="315169158_0" pos="0.00" length="69.09"/>
+        <access friendlyPos="true" lane="43271374_0" pos="9.42" length="90.04"/>
+        <access friendlyPos="true" lane="448686603_0" pos="72.22" length="81.89"/>
+    </trainStop>
+    <trainStop id="338800117.2" lane="550298676#1_0" startPos="0.00" endPos="145.05" friendlyPos="true" name="Maastricht Noord">
+        <access friendlyPos="true" lane="1044659917_0" pos="0.35" length="25.23"/>
+        <access friendlyPos="true" lane="1044659919#0_0" pos="0.00" length="20.34"/>
+        <access friendlyPos="true" lane="1044659919#1_0" pos="0.00" length="23.24"/>
+        <access friendlyPos="true" lane="1044659919#2_0" pos="0.00" length="26.39"/>
+        <access friendlyPos="true" lane="1044659923_0" pos="58.97" length="10.56"/>
+        <access friendlyPos="true" lane="1044659926_0" pos="15.38" length="26.83"/>
+        <access friendlyPos="true" lane="1044659928_0" pos="9.31" length="25.99"/>
+        <access friendlyPos="true" lane="1044659934_0" pos="2.41" length="19.99"/>
+        <access friendlyPos="true" lane="1044659936_0" pos="5.98" length="22.29"/>
+        <access friendlyPos="true" lane="543541779_0" pos="3.69" length="20.38"/>
+    </trainStop>
+    <trainStop id="338800171.0" lane="550298690#1_0" startPos="0.00" endPos="200.00" friendlyPos="true" name="Meerssen">
+        <access friendlyPos="true" lane="-1041360154_0" pos="27.19" length="33.95"/>
+        <access friendlyPos="true" lane="-1041360159#1_0" pos="0.00" length="36.87"/>
+        <access friendlyPos="true" lane="-1041360159#2_0" pos="4.80" length="32.76"/>
+        <access friendlyPos="true" lane="-233107452#0_0" pos="9.37" length="16.11"/>
+        <access friendlyPos="true" lane="1041360153_0" pos="1.27" length="30.83"/>
+        <access friendlyPos="true" lane="1041360154_0" pos="0.00" length="31.15"/>
+        <access friendlyPos="true" lane="1041360158_0" pos="0.74" length="13.80"/>
+        <access friendlyPos="true" lane="1041360159#1_0" pos="29.07" length="37.34"/>
+        <access friendlyPos="true" lane="1041360159#2_0" pos="0.61" length="29.76"/>
+        <access friendlyPos="true" lane="233107452#0_0" pos="0.00" length="18.24"/>
+    </trainStop>
+    <trainStop id="338800171.1" lane="556515598#3_0" startPos="945.83" endPos="1145.83" friendlyPos="true" name="Maastricht Noord">
+        <access friendlyPos="true" lane="1044659917_0" pos="0.35" length="41.84"/>
+        <access friendlyPos="true" lane="1044659919#0_0" pos="0.20" length="38.24"/>
+        <access friendlyPos="true" lane="1044659919#1_0" pos="0.20" length="38.08"/>
+        <access friendlyPos="true" lane="1044659919#2_0" pos="0.00" length="38.32"/>
+        <access friendlyPos="true" lane="1044659923_0" pos="60.88" length="18.53"/>
+        <access friendlyPos="true" lane="1044659924_0" pos="0.00" length="47.15"/>
+        <access friendlyPos="true" lane="1044659926_0" pos="15.38" length="41.87"/>
+        <access friendlyPos="true" lane="1044659928_0" pos="9.31" length="42.83"/>
+        <access friendlyPos="true" lane="1044659934_0" pos="4.26" length="44.74"/>
+        <access friendlyPos="true" lane="543541779_0" pos="3.69" length="47.32"/>
+    </trainStop>
+    <trainStop id="338800082.2" lane="549728014#2_0" startPos="108.45" endPos="308.45" friendlyPos="true" name="Bunde">
+        <access friendlyPos="true" lane="-6777315_0" pos="44.47" length="10.81"/>
+        <access friendlyPos="true" lane="-887658808_0" pos="0.00" length="19.04"/>
+        <access friendlyPos="true" lane="100146402#4_0" pos="15.06" length="0.06"/>
+        <access friendlyPos="true" lane="1040523261_0" pos="0.20" length="11.96"/>
+        <access friendlyPos="true" lane="1040523262_0" pos="0.20" length="14.60"/>
+        <access friendlyPos="true" lane="1490945171_0" pos="0.00" length="12.30"/>
+        <access friendlyPos="true" lane="1490945172_0" pos="0.00" length="12.26"/>
+        <access friendlyPos="true" lane="1490945173_0" pos="0.00" length="13.73"/>
+        <access friendlyPos="true" lane="464953040_0" pos="0.20" length="12.70"/>
+        <access friendlyPos="true" lane="6777315_0" pos="5.45" length="15.60"/>
+    </trainStop>
+    <trainStop id="338800724.1" lane="549822049#1_0" startPos="0.00" endPos="175.64" friendlyPos="true" name="Maastricht">
+        <access friendlyPos="true" lane="1044683963#0_0" pos="5.28" length="4.16"/>
+        <access friendlyPos="true" lane="1044683963#1_0" pos="0.00" length="4.50"/>
+        <access friendlyPos="true" lane="1069919252#0_0" pos="13.18" length="5.64"/>
+        <access friendlyPos="true" lane="222225068#0_0" pos="0.00" length="1.94"/>
+        <access friendlyPos="true" lane="222225068#1_0" pos="0.00" length="8.16"/>
+        <access friendlyPos="true" lane="232211190_0" pos="8.84" length="9.17"/>
+        <access friendlyPos="true" lane="241899905#2_0" pos="13.79" length="4.81"/>
+        <access friendlyPos="true" lane="241899905#3_0" pos="0.00" length="6.27"/>
+        <access friendlyPos="true" lane="315169156_0" pos="6.06" length="1.94"/>
+        <access friendlyPos="true" lane="448196065_0" pos="4.36" length="9.73"/>
+    </trainStop>
+</additional>

@@ -1,0 +1,11 @@
+<nodes>
+    <!-- Sector A -->
+    <node id="A1" x="0" y="0" type="priority"/>
+    <node id="A2" x="0" y="100" type="priority"/>
+    <node id="A3" x="100" y="50" type="traffic_light"/>
+
+    <!-- Sector B -->
+    <node id="B1" x="300" y="0" type="priority"/>
+    <node id="B2" x="300" y="100" type="priority"/>
+    <node id="B3" x="200" y="50" type="traffic_light"/>
+</nodes>

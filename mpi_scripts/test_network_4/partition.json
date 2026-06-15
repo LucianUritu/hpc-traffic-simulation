@@ -1,0 +1,73 @@
+{
+    "nPartitions": 4,
+    "partitionInfoList": [
+        {
+            "partitionIndex": 0,
+            "insideEdges": [
+                { "edgeID": "A1A2" },
+                { "edgeID": "A2A3" },
+                { "edgeID": "A3A4" },
+                { "edgeID": "A4A1" }
+            ],
+            "incomingEdges": [
+                { "edgeID": "B2A3", "fromPartitionIdx": 1 },
+                { "edgeID": "D4A2", "fromPartitionIdx": 3 }
+            ],
+            "outgoingEdges": [
+                { "edgeID": "A3B2", "toPartitionIdx": 1 },
+                { "edgeID": "A2D4", "toPartitionIdx": 3 }
+            ]
+        },
+        {
+            "partitionIndex": 1,
+            "insideEdges": [
+                { "edgeID": "B1B2" },
+                { "edgeID": "B2B3" },
+                { "edgeID": "B3B4" },
+                { "edgeID": "B4B1" }
+            ],
+            "incomingEdges": [
+                { "edgeID": "A3B2", "fromPartitionIdx": 0 },
+                { "edgeID": "C4B3", "fromPartitionIdx": 2 }
+            ],
+            "outgoingEdges": [
+                { "edgeID": "B2A3", "toPartitionIdx": 0 },
+                { "edgeID": "B3C4", "toPartitionIdx": 2 }
+            ]
+        },
+        {
+            "partitionIndex": 2,
+            "insideEdges": [
+                { "edgeID": "C1C2" },
+                { "edgeID": "C2C3" },
+                { "edgeID": "C3C4" },
+                { "edgeID": "C4C1" }
+            ],
+            "incomingEdges": [
+                { "edgeID": "B3C4", "fromPartitionIdx": 1 },
+                { "edgeID": "D3C2", "fromPartitionIdx": 3 }
+            ],
+            "outgoingEdges": [
+                { "edgeID": "C4B3", "toPartitionIdx": 1 },
+                { "edgeID": "C2D3", "toPartitionIdx": 3 }
+            ]
+        },
+        {
+            "partitionIndex": 3,
+            "insideEdges": [
+                { "edgeID": "D1D2" },
+                { "edgeID": "D2D3" },
+                { "edgeID": "D3D4" },
+                { "edgeID": "D4D1" }
+            ],
+            "incomingEdges": [
+                { "edgeID": "C2D3", "fromPartitionIdx": 2 },
+                { "edgeID": "A2D4", "fromPartitionIdx": 0 }
+            ],
+            "outgoingEdges": [
+                { "edgeID": "D3C2", "toPartitionIdx": 2 },
+                { "edgeID": "D4A2", "toPartitionIdx": 0 }
+            ]
+        }
+    ]
+}

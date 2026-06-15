@@ -1,0 +1,2 @@
+/usr/bin/ar qc libnetedit_dialogs_basic.a CMakeFiles/netedit_dialogs_basic.dir/GNEBasicDialog.cpp.o CMakeFiles/netedit_dialogs_basic.dir/GNEErrorBasicDialog.cpp.o CMakeFiles/netedit_dialogs_basic.dir/GNEHelpBasicDialog.cpp.o CMakeFiles/netedit_dialogs_basic.dir/GNEInformationBasicDialog.cpp.o CMakeFiles/netedit_dialogs_basic.dir/GNEOverwriteElement.cpp.o CMakeFiles/netedit_dialogs_basic.dir/GNEQuestionBasicDialog.cpp.o CMakeFiles/netedit_dialogs_basic.dir/GNEWarningBasicDialog.cpp.o
+/usr/bin/ranlib libnetedit_dialogs_basic.a

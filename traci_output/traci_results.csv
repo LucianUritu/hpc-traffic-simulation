@@ -1,0 +1,4 @@
+n_instances,completed,total_time_s,mean_step_latency_ms,throughput_sims_min
+8,8,23.91,6.6417,20.074
+16,16,56.55,15.7033,16.978
+32,32,117.23,32.5436,16.378

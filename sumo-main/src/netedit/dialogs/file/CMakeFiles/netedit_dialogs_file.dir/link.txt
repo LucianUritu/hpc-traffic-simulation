@@ -1,0 +1,2 @@
+/usr/bin/ar qc libnetedit_dialogs_file.a CMakeFiles/netedit_dialogs_file.dir/GNEFileDialog.cpp.o CMakeFiles/netedit_dialogs_file.dir/GNEFilePathDialog.cpp.o CMakeFiles/netedit_dialogs_file.dir/GNEFileSelector.cpp.o
+/usr/bin/ranlib libnetedit_dialogs_file.a

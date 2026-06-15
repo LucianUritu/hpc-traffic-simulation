@@ -1,0 +1,6 @@
+{
+    "config_root_path" : "maastricht_4",
+    "partition_json_relative" : "partition.json",
+    "sumocfg_prefix" : "simulation",
+    "route_partition_prefix" : "partition"
+}

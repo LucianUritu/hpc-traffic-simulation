@@ -1,0 +1,2 @@
+/usr/bin/ar qc libnetedit_dialogs_elements_lists.a CMakeFiles/netedit_dialogs_elements_lists.dir/GNEElementList.cpp.o CMakeFiles/netedit_dialogs_elements_lists.dir/GNEElementTable.cpp.o
+/usr/bin/ranlib libnetedit_dialogs_elements_lists.a

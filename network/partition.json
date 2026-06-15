@@ -1,0 +1,57 @@
+{
+    "nPartitions": 2,
+    "partitionInfoList": [
+        {
+            "partitionIndex": 0,
+            "insideEdges": [
+                {
+                    "edgeID": "A3A1"
+                },
+                {
+                    "edgeID": "A1A2"
+                },
+                {
+                    "edgeID": "A2A3"
+                }
+            ],
+            "incomingEdges": [
+                {
+                    "edgeID": "B3A3",
+                    "fromPartitionIdx": 1
+                }
+            ],
+            "outgoingEdges": [
+                {
+                    "edgeID": "A3B3",
+                    "toPartitionIdx": 1
+                }
+            ]
+        },
+        {
+            "partitionIndex": 1,
+            "insideEdges": [
+                {
+                    "edgeID": "B2B3"
+                },
+                {
+                    "edgeID": "B3B1"
+                },
+                {
+                    "edgeID": "B1B2"
+                }
+            ],
+            "incomingEdges": [
+                {
+                    "edgeID": "A3B3",
+                    "fromPartitionIdx": 0
+                }
+            ],
+            "outgoingEdges": [
+                {
+                    "edgeID": "B3A3",
+                    "toPartitionIdx": 0
+                }
+            ]
+        }
+    ]
+}

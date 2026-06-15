@@ -1,0 +1,49 @@
+@startuml
+folder "Original\nConfig\nFiles"
+package "Public\nTransport\nModule"{
+}
+package "Incident\nResponse\nModule"{
+    
+}
+folder "Modified .rou.xml"
+folder "Modified .net.xml\n+rerouters in additional.xml"
+folder "Modified files"
+folder "Rest of files"
+package "Network\nPartition\nModule"{
+
+}
+
+folder "Paritioned\nConfig\nFiles"
+file "runner.py"
+file "Weights from pre-Run"
+package "HPC SUMO"{
+    component Wrapper1
+    component Wrapper2
+    component MPI
+    component Libsumo
+    component SUMO1
+    component SUMO2
+    Wrapper1 <-r-> MPI
+    Wrapper2 <-l-> MPI
+    Wrapper1 <-d-> Libsumo
+    Wrapper2 <-d-> Libsumo
+    Libsumo <-l-> SUMO1
+    Libsumo <-r-> SUMO2
+
+}
+
+"Original\nConfig\nFiles" -u-> "Public\nTransport\nModule"
+"Original\nConfig\nFiles" -d-> "Incident\nResponse\nModule"
+"Public\nTransport\nModule" -r-> "Modified .rou.xml"
+"Original\nConfig\nFiles" -r-> "Rest of files"
+"Incident\nResponse\nModule" -r-> "Modified .net.xml\n+rerouters in additional.xml"
+"Modified .rou.xml" -d-> "Modified files"
+"Rest of files" -d-> "Modified files"
+"Modified files" -d-> "Network\nPartition\nModule"
+"Modified .net.xml\n+rerouters in additional.xml" -r-> "Modified files"
+"Weights from pre-Run" -u-> "Network\nPartition\nModule"
+"Network\nPartition\nModule" -r->"Paritioned\nConfig\nFiles"
+"Paritioned\nConfig\nFiles" -u-> "runner.py"
+runner.py -l-> Wrapper1 : config1
+runner.py -l-> Wrapper2 : config2
+@enduml

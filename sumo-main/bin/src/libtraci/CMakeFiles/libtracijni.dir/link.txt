@@ -1,0 +1,1 @@
+/usr/bin/c++  -DGL_SILENCE_DEPRECATION -O3 -DNDEBUG -arch arm64 -bundle -Wl,-headerpad_max_install_names -o ../../liblibtracijni.jnilib CMakeFiles/libtracijni.dir/java/libtraciJAVA_wrap.cxx.o   -L/opt/homebrew/lib  -Wl,-rpath,/opt/homebrew/lib ../../libtracistatic.a ../foreign/tcpip/libforeign_tcpip.a

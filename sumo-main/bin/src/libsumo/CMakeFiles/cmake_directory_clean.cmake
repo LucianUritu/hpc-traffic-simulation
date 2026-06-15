@@ -1,0 +1,13 @@
+file(REMOVE_RECURSE
+  "src/libsumo/java/libsumoJAVA_wrap.cxx"
+  "src/libsumo/java/libsumo.java"
+  "src/libsumo/java/libsumoJNI.java"
+  "src/libsumo/CMakeFiles/libsumojni.dir/libsumoJAVA.stamp"
+  "src/libsumo/Eclipse.Sumo.Libsumo/libsumoCSHARP_wrap.cxx"
+  "src/libsumo/Eclipse.Sumo.Libsumo/libsumo.cs"
+  "src/libsumo/Eclipse.Sumo.Libsumo/libsumoPINVOKE.cs"
+  "src/libsumo/CMakeFiles/libsumocs.dir/libsumoCSHARP.stamp"
+  "src/libsumo/libsumoPYTHON_wrap.cxx"
+  "/Users/antonilazewski/Documents/Year_2/group-3-hpc/sumo-main/tools/libsumo/libsumo.py"
+  "src/libsumo/CMakeFiles/libsumo.dir/libsumoPYTHON.stamp"
+)

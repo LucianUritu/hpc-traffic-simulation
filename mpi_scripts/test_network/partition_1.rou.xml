@@ -1,0 +1,7 @@
+<routes>
+    <vType id="car" accel="1.0" decel="4.5" maxSpeed="10"/>
+
+    <route id="loopRoute"
+           edges="A1A2 A2A3 A3B3 B3B1 B1B2 B2B3 B3A3 A3A1"/>
+       
+</routes>

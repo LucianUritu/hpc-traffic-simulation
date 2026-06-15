@@ -1,0 +1,13 @@
+file(REMOVE_RECURSE
+  "src/libtraci/java/libtraciJAVA_wrap.cxx"
+  "src/libtraci/java/libtraci.java"
+  "src/libtraci/java/libtraciJNI.java"
+  "src/libtraci/CMakeFiles/libtracijni.dir/libtraciJAVA.stamp"
+  "src/libtraci/Eclipse.Sumo.Libtraci/libtraciCSHARP_wrap.cxx"
+  "src/libtraci/Eclipse.Sumo.Libtraci/libtraci.cs"
+  "src/libtraci/Eclipse.Sumo.Libtraci/libtraciPINVOKE.cs"
+  "src/libtraci/CMakeFiles/libtracics.dir/libtraciCSHARP.stamp"
+  "src/libtraci/libtraciPYTHON_wrap.cxx"
+  "tools/libtraci/libtraci.py"
+  "src/libtraci/CMakeFiles/libtraci.dir/libtraciPYTHON.stamp"
+)

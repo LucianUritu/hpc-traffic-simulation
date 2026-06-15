@@ -1,0 +1,15 @@
+<configuration>
+    <input>
+        <net-file value="maastricht_connected.net.xml"/>
+        <route-files value="routes_6.rou.xml"/>
+    </input>
+    <time>
+        <step-length value="0.1"/>
+        <begin value="0"/>
+        <end value="3600"/>
+    </time>
+    <output>
+        <tripinfo-output value="tripinfo_6.xml"/>
+        <edgedata-output value="edgedata_6.xml"/>
+    </output>
+</configuration>

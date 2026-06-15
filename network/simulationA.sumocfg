@@ -1,0 +1,6 @@
+<configuration>
+    <input>
+        <net-file value="network.net.xml"/>
+        <route-files value="routesLoop.rou.xml"/>
+    </input>
+</configuration>

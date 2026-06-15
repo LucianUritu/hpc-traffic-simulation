@@ -1,0 +1,10 @@
+<configuration>
+    <input>
+        <net-file value="network.net.xml"/>
+        <route-files value="partition_2.rou.xml"/>
+    </input>
+    <time>
+        <step-length value="0.1"/>
+        <end value="10000"/>
+    </time>
+</configuration>

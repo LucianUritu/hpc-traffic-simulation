@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-06-03T03:25:17.364028+01:00 by Eclipse SUMO libsumo 1.26.0
+<libsumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/libsumoConfiguration.xsd">
+
+    <input>
+        <net-file value="/Users/ivrs/group-3-hpc/mpi_scripts/../testing/MPI/GRID/maastricht_connected.net.xml"/>
+        <route-files value="/Users/ivrs/group-3-hpc/mpi_scripts/../testing/MPI/GRID/test_routes_1.rou.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="/Users/ivrs/group-3-hpc/mpi_scripts/../testing/MPI/GRID/tripinfo_1.xml"/>
+        <edgedata-output value="/Users/ivrs/group-3-hpc/mpi_scripts/../testing/MPI/GRID/edgedata_1.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+        <step-length value="0.05"/>
+    </time>
+
+    <processing>
+        <collision.action value="none"/>
+    </processing>
+
+    <report>
+        <verbose value="false"/>
+        <no-warnings value="true"/>
+    </report>
+
+</libsumoConfiguration>
+-->
+
+<tripinfos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/tripinfo_file.xsd">
+    <tripinfo id="9" depart="111.40" departLane=":cluster_10688537560_41957796_41957871_7_0" departPos="16.09" departSpeed="0.00" departDelay="0.00" arrival="140.75" arrivalLane="7124114_0" arrivalPos="377.19" arrivalSpeed="14.66" duration="29.35" routeLength="377.66" waitingTime="0.05" waitingCount="1" stopTime="0.00" timeLoss="3.68" rerouteNo="0" devices="tripinfo_9" vType="DEFAULT_VEHTYPE" speedFactor="1.06" vaporized=""/>
+    <tripinfo id="86" depart="172.00" departLane="7124072_0" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="191.80" arrivalLane="7124115_0" arrivalPos="0.41" arrivalSpeed="14.68" duration="19.80" routeLength="238.00" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="3.59" rerouteNo="0" devices="tripinfo_86" vType="DEFAULT_VEHTYPE" speedFactor="1.06" vaporized="traci"/>
+    <tripinfo id="g_86" depart="191.85" departLane="7124115_0" departPos="1.13" departSpeed="0.00" departDelay="0.00" arrival="192.40" arrivalLane="7124115_0" arrivalPos="1.13" arrivalSpeed="0.00" duration="0.55" routeLength="0.00" waitingTime="0.50" waitingCount="1" stopTime="0.00" timeLoss="0.50" rerouteNo="0" devices="tripinfo_g_86" vType="DEFAULT_VEHTYPE" speedFactor="1.01" vaporized="traci"/>
+    <tripinfo id="18" depart="137.30" departLane="7124114_0" departPos="0.02" departSpeed="0.00" departDelay="0.00" arrival="194.40" arrivalLane="7124112_0" arrivalPos="236.20" arrivalSpeed="12.98" duration="57.10" routeLength="700.61" waitingTime="0.05" waitingCount="1" stopTime="0.00" timeLoss="3.32" rerouteNo="0" devices="tripinfo_18" vType="DEFAULT_VEHTYPE" speedFactor="0.94" vaporized=""/>
+    <tripinfo id="38" depart="383.10" departLane=":cluster_10688537560_41957796_41957871_7_0" departPos="16.06" departSpeed="0.00" departDelay="0.00" arrival="412.00" arrivalLane="7124114_0" arrivalPos="377.19" arrivalSpeed="15.03" duration="28.90" routeLength="377.69" waitingTime="0.05" waitingCount="1" stopTime="0.00" timeLoss="3.79" rerouteNo="0" devices="tripinfo_38" vType="DEFAULT_VEHTYPE" speedFactor="1.08" vaporized=""/>
+    <tripinfo id="237" depart="938.45" departLane=":41958029_1_0" departPos="10.77" departSpeed="0.00" departDelay="0.00" arrival="971.30" arrivalLane="-7123993#0_0" arrivalPos="0.20" arrivalSpeed="6.41" duration="32.85" routeLength="260.41" waitingTime="0.05" waitingCount="1" stopTime="0.00" timeLoss="2.20" rerouteNo="0" devices="tripinfo_237" vType="DEFAULT_VEHTYPE" speedFactor="1.03" vaporized=""/>
+    <tripinfo id="227" depart="1012.30" departLane=":cluster_10688537560_41957796_41957871_7_0" departPos="16.06" departSpeed="0.00" departDelay="0.00" arrival="1100.95" arrivalLane="7124115_0" arrivalPos="0.55" arrivalSpeed="11.50" duration="88.65" routeLength="949.02" waitingTime="0.05" waitingCount="1" stopTime="0.00" timeLoss="5.29" rerouteNo="0" devices="tripinfo_227" vType="DEFAULT_VEHTYPE" speedFactor="0.83" vaporized="traci"/>
+    <tripinfo id="g_227" depart="1101.00" departLane="7124115_0" departPos="1.12" departSpeed="0.00" departDelay="0.00" arrival="1101.55" arrivalLane="7124115_0" arrivalPos="1.12" arrivalSpeed="0.00" duration="0.55" routeLength="0.00" waitingTime="0.50" waitingCount="1" stopTime="0.00" timeLoss="0.50" rerouteNo="0" devices="tripinfo_g_227" vType="DEFAULT_VEHTYPE" speedFactor="1.05" vaporized="traci"/>
+    <tripinfo id="488" depart="1384.85" departLane=":cluster_10688537560_41957796_41957871_7_0" departPos="16.37" departSpeed="0.00" departDelay="0.00" arrival="1425.05" arrivalLane="934635219_0" arrivalPos="70.51" arrivalSpeed="12.27" duration="40.20" routeLength="456.10" waitingTime="0.05" waitingCount="1" stopTime="0.00" timeLoss="3.14" rerouteNo="0" devices="tripinfo_488" vType="DEFAULT_VEHTYPE" speedFactor="0.89" vaporized=""/>
+    <tripinfo id="563" depart="1460.80" departLane=":41958029_1_0" departPos="10.48" departSpeed="0.00" departDelay="0.00" arrival="1499.60" arrivalLane="-7123993#0_0" arrivalPos="0.20" arrivalSpeed="5.34" duration="38.80" routeLength="260.70" waitingTime="0.05" waitingCount="1" stopTime="0.00" timeLoss="1.92" rerouteNo="0" devices="tripinfo_563" vType="DEFAULT_VEHTYPE" speedFactor="0.86" vaporized=""/>
+    <tripinfo id="660" depart="1480.50" departLane="738286388#2_0" departPos="0.01" departSpeed="0.00" departDelay="0.00" arrival="1511.80" arrivalLane="-7123993#0_0" arrivalPos="0.20" arrivalSpeed="6.81" duration="31.30" routeLength="260.31" waitingTime="0.05" waitingCount="1" stopTime="0.00" timeLoss="2.34" rerouteNo="0" devices="tripinfo_660" vType="DEFAULT_VEHTYPE" speedFactor="1.09" vaporized=""/>
+    <tripinfo id="474" depart="1444.05" departLane=":cluster_10688537560_41957796_41957871_7_0" departPos="16.33" departSpeed="0.00" departDelay="0.00" arrival="1523.90" arrivalLane="7124115_0" arrivalPos="0.16" arrivalSpeed="12.96" duration="79.85" routeLength="948.36" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="6.02" rerouteNo="0" devices="tripinfo_474" vType="DEFAULT_VEHTYPE" speedFactor="0.94" vaporized="traci"/>
+    <tripinfo id="g_474" depart="1523.95" departLane="7124115_0" departPos="0.80" departSpeed="0.00" departDelay="0.00" arrival="1524.50" arrivalLane="7124115_0" arrivalPos="0.80" arrivalSpeed="0.00" duration="0.55" routeLength="0.00" waitingTime="0.50" waitingCount="1" stopTime="0.00" timeLoss="0.50" rerouteNo="0" devices="tripinfo_g_474" vType="DEFAULT_VEHTYPE" speedFactor="1.03" vaporized="traci"/>
+    <tripinfo id="675" depart="1740.60" departLane=":41958029_1_0" departPos="10.63" departSpeed="0.00" departDelay="0.00" arrival="1773.05" arrivalLane="-7123993#0_0" arrivalPos="0.20" arrivalSpeed="6.55" duration="32.45" routeLength="260.55" waitingTime="0.05" waitingCount="1" stopTime="0.00" timeLoss="2.26" rerouteNo="0" devices="tripinfo_675" vType="DEFAULT_VEHTYPE" speedFactor="1.05" vaporized=""/>
+    <tripinfo id="686" depart="1822.70" departLane=":cluster_10688537560_41957796_41957871_7_0" departPos="16.03" departSpeed="0.00" departDelay="0.00" arrival="1850.85" arrivalLane="7124114_0" arrivalPos="377.19" arrivalSpeed="15.58" duration="28.15" routeLength="377.72" waitingTime="0.05" waitingCount="1" stopTime="0.00" timeLoss="3.93" rerouteNo="0" devices="tripinfo_686" vType="DEFAULT_VEHTYPE" speedFactor="1.12" vaporized=""/>
+    <tripinfo id="760" depart="1894.10" departLane=":cluster_10688537560_41957796_41957871_7_0" departPos="16.35" departSpeed="0.00" departDelay="0.00" arrival="1930.70" arrivalLane="934635219_0" arrivalPos="70.51" arrivalSpeed="13.73" duration="36.60" routeLength="456.12" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="3.44" rerouteNo="0" devices="tripinfo_760" vType="DEFAULT_VEHTYPE" speedFactor="0.99" vaporized=""/>
+    <tripinfo id="858" depart="1948.80" departLane=":41958029_1_0" departPos="10.82" departSpeed="0.00" departDelay="0.00" arrival="1984.85" arrivalLane="7123993#1_0" arrivalPos="0.20" arrivalSpeed="5.77" duration="36.05" routeLength="260.36" waitingTime="0.05" waitingCount="1" stopTime="0.00" timeLoss="1.99" rerouteNo="0" devices="tripinfo_858" vType="DEFAULT_VEHTYPE" speedFactor="0.93" vaporized=""/>
+    <tripinfo id="977" depart="2074.10" departLane=":cluster_10688537560_41957796_41957871_7_0" departPos="16.24" departSpeed="0.00" departDelay="0.00" arrival="2134.55" arrivalLane="7124112_0" arrivalPos="236.20" arrivalSpeed="12.15" duration="60.45" routeLength="700.95" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="2.98" rerouteNo="0" devices="tripinfo_977" vType="DEFAULT_VEHTYPE" speedFactor="0.88" vaporized=""/>
+    <tripinfo id="1075" depart="2150.00" departLane="934635219_0" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="2199.65" arrivalLane="7124115_0" arrivalPos="0.52" arrivalSpeed="13.00" duration="49.65" routeLength="557.99" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="5.80" rerouteNo="0" devices="tripinfo_1075" vType="DEFAULT_VEHTYPE" speedFactor="0.94" vaporized="traci"/>
+    <tripinfo id="g_1075" depart="2199.70" departLane="7124115_0" departPos="1.17" departSpeed="0.00" departDelay="0.00" arrival="2200.25" arrivalLane="7124115_0" arrivalPos="1.17" arrivalSpeed="0.00" duration="0.55" routeLength="0.00" waitingTime="0.50" waitingCount="1" stopTime="0.00" timeLoss="0.50" rerouteNo="0" devices="tripinfo_g_1075" vType="DEFAULT_VEHTYPE" speedFactor="0.94" vaporized="traci"/>
+    <tripinfo id="923" depart="2164.05" departLane=":cluster_10688537560_41957796_41957871_7_0" departPos="16.39" departSpeed="0.00" departDelay="0.00" arrival="2243.55" arrivalLane="7124115_0" arrivalPos="0.37" arrivalSpeed="13.06" duration="79.50" routeLength="948.50" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="5.93" rerouteNo="0" devices="tripinfo_923" vType="DEFAULT_VEHTYPE" speedFactor="0.94" vaporized="traci"/>
+    <tripinfo id="g_923" depart="2243.60" departLane="7124115_0" departPos="1.01" departSpeed="0.00" departDelay="0.00" arrival="2244.15" arrivalLane="7124115_0" arrivalPos="1.01" arrivalSpeed="0.00" duration="0.55" routeLength="0.00" waitingTime="0.50" waitingCount="1" stopTime="0.00" timeLoss="0.50" rerouteNo="0" devices="tripinfo_g_923" vType="DEFAULT_VEHTYPE" speedFactor="1.16" vaporized="traci"/>
+    <tripinfo id="986" depart="2434.05" departLane=":cluster_10688537560_41957796_41957871_7_0" departPos="16.31" departSpeed="0.00" departDelay="0.00" arrival="2469.90" arrivalLane="934635219_0" arrivalPos="70.51" arrivalSpeed="14.11" duration="35.85" routeLength="456.16" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="3.58" rerouteNo="0" devices="tripinfo_986" vType="DEFAULT_VEHTYPE" speedFactor="1.02" vaporized=""/>
+    <tripinfo id="1290" depart="2704.15" departLane=":cluster_10688537560_41957796_41957871_7_0" departPos="16.54" departSpeed="0.00" departDelay="0.00" arrival="2734.55" arrivalLane="7124114_0" arrivalPos="377.19" arrivalSpeed="14.00" duration="30.40" routeLength="377.21" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="3.48" rerouteNo="0" devices="tripinfo_1290" vType="DEFAULT_VEHTYPE" speedFactor="1.01" vaporized=""/>
+    <tripinfo id="1477" depart="2954.00" departLane="7124114_0" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="3028.55" arrivalLane="7124115_0" arrivalPos="0.45" arrivalSpeed="13.98" duration="74.55" routeLength="943.32" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="6.38" rerouteNo="0" devices="tripinfo_1477" vType="DEFAULT_VEHTYPE" speedFactor="1.01" vaporized="traci"/>
+    <tripinfo id="g_1477" depart="3028.60" departLane="7124115_0" departPos="1.14" departSpeed="0.00" departDelay="0.00" arrival="3029.15" arrivalLane="7124115_0" arrivalPos="1.14" arrivalSpeed="0.00" duration="0.55" routeLength="0.00" waitingTime="0.50" waitingCount="1" stopTime="0.00" timeLoss="0.50" rerouteNo="0" devices="tripinfo_g_1477" vType="DEFAULT_VEHTYPE" speedFactor="0.97" vaporized="traci"/>
+</tripinfos>

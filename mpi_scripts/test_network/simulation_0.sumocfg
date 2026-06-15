@@ -1,0 +1,6 @@
+<configuration>
+    <input>
+        <net-file value="network.net.xml"/>
+        <route-files value="partition_0.rou.xml"/>
+    </input>
+</configuration>

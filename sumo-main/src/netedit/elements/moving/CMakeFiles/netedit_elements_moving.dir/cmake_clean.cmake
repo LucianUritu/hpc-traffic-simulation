@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElement.cpp.o"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElement.cpp.o.d"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementConnection.cpp.o"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementConnection.cpp.o.d"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementCrossing.cpp.o"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementCrossing.cpp.o.d"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementEdge.cpp.o"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementEdge.cpp.o.d"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementJunction.cpp.o"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementJunction.cpp.o.d"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementLane.cpp.o"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementLane.cpp.o.d"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementLaneDouble.cpp.o"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementLaneDouble.cpp.o.d"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementLaneSingle.cpp.o"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementLaneSingle.cpp.o.d"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementPlan.cpp.o"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementPlan.cpp.o.d"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementPlanParent.cpp.o"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementPlanParent.cpp.o.d"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementShape.cpp.o"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementShape.cpp.o.d"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementVehicle.cpp.o"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementVehicle.cpp.o.d"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementView.cpp.o"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementView.cpp.o.d"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementViewResizable.cpp.o"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveElementViewResizable.cpp.o.d"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveOffset.cpp.o"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveOffset.cpp.o.d"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveOperation.cpp.o"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveOperation.cpp.o.d"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveResult.cpp.o"
+  "CMakeFiles/netedit_elements_moving.dir/GNEMoveResult.cpp.o.d"
+  "libnetedit_elements_moving.a"
+  "libnetedit_elements_moving.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/netedit_elements_moving.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

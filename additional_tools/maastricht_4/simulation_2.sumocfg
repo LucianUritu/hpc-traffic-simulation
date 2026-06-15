@@ -1,0 +1,22 @@
+<configuration>
+    <input>
+        <net-file value="maastricht_connected.net.xml"/>
+        <route-files value="routes_2.rou.xml"/>
+    </input>
+    <time>
+        <step-length value="0.1"/>
+        <begin value="0"/>
+        <end value="3600"/>
+    </time>
+    <output>
+        <tripinfo-output value="tripinfo_2.xml"/>
+        <edgedata-output value="edgedata_2.xml"/>
+    </output>
+    <processing>
+        <collision.action value="none"/>
+    </processing>
+    <report>
+        <no-warnings value="true"/>
+        <verbose value="false"/>
+    </report>
+</configuration>

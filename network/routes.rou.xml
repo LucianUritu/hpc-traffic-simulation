@@ -1,0 +1,12 @@
+<routes>
+    <vType id="car" accel="1.0" decel="4.5" maxSpeed="10"/>
+
+    <flow id="A_to_B" type="car" from="A1A2" to="A3B3" begin="0" end="10000" vehsPerHour="7200"/>
+    <flow id="B_to_A" type="car" from="B1B2" to="B3A3" begin="0" end="10000" vehsPerHour="7200"/>
+    <!--Documentation for better understanding. TODO: Delete before submissions
+        flow        -> generates cars over time
+        vehsPerHour -> how many cars per hour
+        from        -> starting node
+        to          -> destination node 
+    -->
+</routes>

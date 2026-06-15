@@ -1,0 +1,21 @@
+@startuml
+component prototype.py
+component simulationA
+component simulationB
+
+component SUMO_A
+component SUMO_B
+
+component TraCI
+
+prototype.py -d-> simulationA : "Start, sendA, recvA"
+prototype.py -d-> simulationB : "Start, sendB, recvB"
+
+simulationA <-r-> simulationB : "Border edge info"
+simulationA <--> TraCI
+simulationB <--> TraCI
+
+TraCI <--> SUMO_A
+TraCI <--> SUMO_B
+
+@enduml

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-06-03T03:22:52.434211+01:00 by Eclipse SUMO libsumo 1.26.0
+<libsumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/libsumoConfiguration.xsd">
+
+    <input>
+        <net-file value="/Users/ivrs/group-3-hpc/mpi_scripts/../testing/MPI/GRID/maastricht_connected.net.xml"/>
+        <route-files value="/Users/ivrs/group-3-hpc/mpi_scripts/../testing/MPI/GRID/test_routes_1.rou.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="/Users/ivrs/group-3-hpc/mpi_scripts/../testing/MPI/GRID/tripinfo_1.xml"/>
+        <edgedata-output value="/Users/ivrs/group-3-hpc/mpi_scripts/../testing/MPI/GRID/edgedata_1.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+        <step-length value="0.05"/>
+    </time>
+
+    <processing>
+        <collision.action value="none"/>
+    </processing>
+
+    <report>
+        <verbose value="false"/>
+        <no-warnings value="true"/>
+    </report>
+
+</libsumoConfiguration>
+-->
+
+<meandata xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/meandata_file.xsd">
+    <interval begin="0.00" end="3600.00" id="DEFAULT_EDGEDATA">
+        <edge id="-7123993#0" sampledSeconds="0.16" traveltime="0.03" overlapTraveltime="0.82" density="0.17" overlapDensity="0.22" laneDensity="0.17" occupancy="0.00" waitingTime="0.00" timeLoss="0.04" speed="6.38" speedRelative="0.77" departed="0" arrived="4" entered="4" left="0" laneChangedFrom="0" laneChangedTo="0" flow="3.79"/>
+        <edge id="7123993#1" sampledSeconds="0.03" traveltime="0.03" overlapTraveltime="0.90" density="0.04" overlapDensity="0.04" laneDensity="0.04" occupancy="0.00" waitingTime="0.00" timeLoss="0.01" speed="5.77" speedRelative="0.69" departed="0" arrived="1" entered="1" left="0" laneChangedFrom="0" laneChangedTo="0" flow="0.83"/>
+        <edge id="7124072" sampledSeconds="121.74" traveltime="19.98" overlapTraveltime="20.36" density="0.14" overlapDensity="0.14" laneDensity="0.14" occupancy="0.07" waitingTime="0.00" timeLoss="12.81" speed="11.77" speedRelative="0.85" departed="1" arrived="0" entered="5" left="6" laneChangedFrom="0" laneChangedTo="0" flow="5.98"/>
+        <edge id="7124112" sampledSeconds="140.71" traveltime="19.04" overlapTraveltime="20.21" density="0.16" overlapDensity="0.17" laneDensity="0.16" occupancy="0.08" waitingTime="0.00" timeLoss="4.68" speed="11.93" speedRelative="0.86" departed="0" arrived="2" entered="7" left="5" laneChangedFrom="0" laneChangedTo="0" flow="7.00"/>
+        <edge id="7124114" sampledSeconds="405.76" traveltime="30.97" overlapTraveltime="31.36" density="0.30" overlapDensity="0.30" laneDensity="0.30" occupancy="0.14" waitingTime="0.05" timeLoss="38.89" speed="12.19" speedRelative="0.88" departed="2" arrived="4" entered="11" left="9" laneChangedFrom="0" laneChangedTo="0" flow="12.99"/>
+        <edge id="7124115" sampledSeconds="3.19" traveltime="479.41" overlapTraveltime="485.89" density="0.00" overlapDensity="0.00" laneDensity="0.00" occupancy="0.00" waitingTime="3.00" timeLoss="3.00" speed="0.77" speedRelative="0.06" departed="6" arrived="0" entered="6" left="12" laneChangedFrom="0" laneChangedTo="0" vaporized="12" flow="0.01"/>
+        <edge id="738286388#2" sampledSeconds="203.55" traveltime="33.10" overlapTraveltime="33.92" density="0.22" overlapDensity="0.22" laneDensity="0.22" occupancy="0.11" waitingTime="0.05" timeLoss="10.66" speed="7.58" speedRelative="0.91" departed="1" arrived="0" entered="5" left="6" laneChangedFrom="0" laneChangedTo="0" flow="6.00"/>
+        <edge id="934635219" sampledSeconds="60.03" traveltime="5.77" overlapTraveltime="6.16" density="0.23" overlapDensity="0.24" laneDensity="0.11" occupancy="0.06" waitingTime="0.00" timeLoss="3.27" speed="12.25" speedRelative="0.88" departed="1" arrived="3" entered="9" left="7" laneChangedFrom="0" laneChangedTo="0" flow="9.93"/>
+    </interval>
+</meandata>

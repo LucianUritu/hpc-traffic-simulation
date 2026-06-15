@@ -1,0 +1,2 @@
+/usr/bin/ar qc libnetedit_dialogs_elements.a CMakeFiles/netedit_dialogs_elements.dir/GNEAttributeCarrierDialog.cpp.o CMakeFiles/netedit_dialogs_elements.dir/GNECalibratorDialog.cpp.o CMakeFiles/netedit_dialogs_elements.dir/GNEDistributionRefDialog.cpp.o CMakeFiles/netedit_dialogs_elements.dir/GNERerouterDialog.cpp.o CMakeFiles/netedit_dialogs_elements.dir/GNERerouterIntervalDialog.cpp.o CMakeFiles/netedit_dialogs_elements.dir/GNEVariableSpeedSignDialog.cpp.o CMakeFiles/netedit_dialogs_elements.dir/GNEVehicleTypeDialog.cpp.o
+/usr/bin/ranlib libnetedit_dialogs_elements.a

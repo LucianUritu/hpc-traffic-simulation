@@ -1,0 +1,2 @@
+/usr/bin/ar qc libnetedit_dialogs_run.a CMakeFiles/netedit_dialogs_run.dir/GNERunDialog.cpp.o CMakeFiles/netedit_dialogs_run.dir/GNERunNetgenerateDialog.cpp.o CMakeFiles/netedit_dialogs_run.dir/GNERunPythonToolDialog.cpp.o
+/usr/bin/ranlib libnetedit_dialogs_run.a

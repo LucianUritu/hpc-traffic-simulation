@@ -1,0 +1,2 @@
+/usr/bin/ar qc libnetedit_dialogs_fix.a CMakeFiles/netedit_dialogs_fix.dir/GNEFixAdditionalElementsDialog.cpp.o CMakeFiles/netedit_dialogs_fix.dir/GNEFixDemandElementsDialog.cpp.o CMakeFiles/netedit_dialogs_fix.dir/GNEFixNetworkElements.cpp.o
+/usr/bin/ranlib libnetedit_dialogs_fix.a

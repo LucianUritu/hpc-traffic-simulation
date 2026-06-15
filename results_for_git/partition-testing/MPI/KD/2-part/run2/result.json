@@ -1,0 +1,13 @@
+{
+    "communicationTimesTotal": [
+        0.7462079040000325,
+        0.6170865089996118
+    ],
+    "partitions": 2,
+    "runtime": 46.188281114,
+    "simulationTimesTotal": [
+        40.1230942369996,
+        36.2701472150001
+    ],
+    "stepsTotal": 72000
+}

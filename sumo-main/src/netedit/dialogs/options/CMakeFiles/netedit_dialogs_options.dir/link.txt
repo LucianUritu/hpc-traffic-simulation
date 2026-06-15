@@ -1,0 +1,2 @@
+/usr/bin/ar qc libnetedit_dialogs_options.a CMakeFiles/netedit_dialogs_options.dir/GNENetgenerateOptionsDialog.cpp.o CMakeFiles/netedit_dialogs_options.dir/GNENeteditOptionsDialog.cpp.o CMakeFiles/netedit_dialogs_options.dir/GNEOptionsEditor.cpp.o CMakeFiles/netedit_dialogs_options.dir/GNEOptionsEditorRow.cpp.o CMakeFiles/netedit_dialogs_options.dir/GNESumoOptionsDialog.cpp.o
+/usr/bin/ranlib libnetedit_dialogs_options.a
